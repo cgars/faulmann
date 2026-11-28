@@ -17,7 +17,7 @@ notices:
 
 Während man sich andernorts noch fragt, wer die zunehmend grenzüberschreitenden Protestbewegungen eigentlich organisiert, hat man in Frankreich offenbar schon damit begonnen, sie zu orchestrieren.
 
-Das Orchestre du Nouveau Monde begleitet die französischen Proteste. Seine gegenwärtige Hymne: "J'ai deux passions, la fanfare et la révolution" - ich habe zwei Leidenschaften, die Blaskapelle und die Revolution. Die Melodie entstammt ausgerechnet dem Schlager "Speedy Gonzales", der Anfang der sechziger Jahre durch Pat Boone bekannt wurde.
+Das Orchestre du Nouveau Monde begleitet die französischen Proteste. Seine gegenwärtige Hymne: "J'ai deux passions, la fanfare et la révolution" - ich habe zwei Leidenschaften, die Fanfare und die Revolution. Die Melodie entstammt ausgerechnet dem Schlager "Speedy Gonzales", der Anfang der sechziger Jahre durch Pat Boone bekannt wurde.
 
 Kim Fischer widmete dem Phänomen im [Zündfunk auf Bayern 2](https://www.br.de/radio/bayern2/sendungen/zuendfunk/orchester-proteste-frankreich-musik-passion-revolution-100.html) einen ausgesprochen lesens- und hörenswerten Beitrag.
 
