@@ -13,6 +13,8 @@ format: short
 notices:
   - title: "Eine Melodie auf Wanderschaft"
     text: "Aus einem amerikanischen Popsong der sechziger Jahre wird ein französisches Protestlied, aus einem französischen Protestlied ein japanisches. Melodien scheinen sich um nationale Grenzen noch weniger zu scheren als Zugvögel."
+  - title: "Eine kleine Tour de Babel"
+    text: "Die französische \"fanfare\" ließe sich durchaus mit \"Blaskapelle\" übersetzen. Damit wären die Instrumente einigermaßen treffend beschrieben, das kulturelle Phänomen hingegen nur bedingt. Jacques Derrida hat in seinem Essay \"Des tours de Babel\" die Spannung zwischen der Notwendigkeit und der Unmöglichkeit vollständiger Übersetzung untersucht. Doch auch der Verzicht auf eine Übersetzung entkommt diesem Problem nicht: Selbst ein unverändertes Wort verändert seine Bedeutung, sobald es in einen anderen sprachlichen und kulturellen Zusammenhang eintritt. Die Fanfare ist über die Grenze gelangt. Ob sie dort noch dieselbe ist, bleibt offen."
 ---
 
 Während man sich andernorts noch fragt, wer die zunehmend grenzüberschreitenden Protestbewegungen eigentlich organisiert, hat man in Frankreich offenbar schon damit begonnen, sie zu orchestrieren.
