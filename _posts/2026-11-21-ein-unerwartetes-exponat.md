@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Ein unerwartetes Exponat"
-date: 2026-11-21
-published: false
+date: 2026-11-29
+published: true
 categories: [faulmann, koeln, museum]
 tags: [mok, asiatische-hornisse, japanischer-garten, cafe-ume, singhsmart]
 teaser: "Drei Samosas, ein sehr kleines Krabbenbrötchen und ein unerwarteter Fund hinter dem japanischen Garten."
