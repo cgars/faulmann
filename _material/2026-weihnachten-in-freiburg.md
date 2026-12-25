@@ -82,7 +82,7 @@ Möglicher Übergang über die Frage, was im Lauf des Jahres im Faulwald eigentl
 - [Xanten I - Ein Purpurstreifen genügt](../_posts/2026-08-22-xanten.md), [II - Zwölf verschwundene Eichenbalken](../_posts/2026-08-22-xanten-teil-2.md) und [III - Zwölf Balken. Sieben Männer. Ein Ofen.](../_posts/2026-08-22-xanten-teil-3.md). Aus einem Ausflug wurde ein ganzer Tag in der Colonia Ulpia Traiana. Die ersten Comicseiten. Vielleicht vom gemeinsamen Essen oder von den vielen Händen bei der Rettung erzählen.
 - [Ein Fenster, acht Engel und zwei Sandwiches](../_posts/2026-09-19-ein-fenster-in-die-falsche-richtung.md). Der Badische Undsatz und die geteilten Brioche-Sandwiches. Als Erinnerung beim zweiten Kaffee denkbar.
 - [Der Captain hat die Brücke verlassen](../_posts/2026-11-01-der-captain-hat-die-bruecke-verlassen.md). Liora weiß, wie lange sich Dachsbert auf das Gespräch gefreut hat. Der Toast auf Picard und auf den Mann, der ihn uns geschenkt hat. Wie die Figuren zu hörbaren Stimmen kamen.
-- Museumsnacht, NS-Dokumentationszentrum und [Ein unerwartetes Exponat](../_posts/2026-11-21-ein-unerwartetes-exponat.md) im MAKK. Die Hornissenkugel.
+- Museumsnacht, NS-Dokumentationszentrum und [Ein unerwartetes Exponat](../_posts/2026-11-21-ein-unerwartetes-exponat.md) am Museum für Ostasiatische Kunst. Die Hornissenkugel hing außerhalb des japanischen Gartens.
 - Vesper im alten Viadukt und die kurzen Texte im Lucus, etwa [Die Kosten des Sparens](../_lucus/die-kosten-des-sparens.md).
 - Die Arbeit an der Familiengeschichte. Alte Dokumente, Handschriften, die erste gemeinsame Hörfassung an Weihnachten. Für die Blogfassung auswählen, was davon im Familienkreis bleiben soll.
 
