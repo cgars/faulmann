@@ -12,17 +12,23 @@ In den Tagen, die er über Weihnachten in Freiburg verbrachte, stellten sich nac
 
 ## Die beiden Ufer
 
-In Freiburg aß Faulmann zunächst einmal indisch. Der Inder stand vor dem toom-Baumarkt. Faulmann hatte schon verschiedentlich die Erfahrung gemacht, dass man, um in einem Gewerbegebiet gut zu essen, gelegentlich vor der Tür bleiben musste.
+Eine der ersten Freiburger Mahlzeiten nahm Faulmann beim Inder vor dem toom-Baumarkt ein. Wenn er in Köln erzählte, wo man in seiner alten Heimat gut indisch essen konnte, musste er sich immer ein wenig zusammennehmen, um mit der Wegbeschreibung nicht gleich beim Baumarkt anzufangen.
 
-Für das Weihnachtsessen fuhr er nach Frankreich.
+Für das Weihnachtsessen fuhr er mit der Elektrokutsche ins Elsass.
 
-Einen Teil des Weges war er zuletzt mit dem Fahrrad gefahren. Beim Radfahren hatte er seinerzeit reichlich Gelegenheit gehabt, sich mit einer bestimmten Baumgruppe in der Ferne zu beschäftigen. Er hatte ihr eine ganze Weile beim Näherkommen zugesehen. Als er sie jetzt aus der Elektrokutsche wiedererkannte, war er auch schon daran vorbei.
+Einige der Wege, auf denen er jetzt unterwegs war, war er zuletzt mit dem Fahrrad gefahren. Das hatte eine eigentümliche Verschiebung der Entfernungsverhältnisse zur Folge. Ortschaften, zwischen denen seiner Erinnerung nach durchaus nennenswerte Teile eines Nachmittags gelegen hatten, befanden sich plötzlich in unmittelbarer Nachbarschaft.
+
+Überhaupt hatte Faulmann den Eindruck, dass er, seit er wieder mehr mit dem Fahrrad unterwegs war, eine wesentlich differenziertere Vorstellung von der Geographie seiner alten Heimat entwickelt hatte. Einschließlich einer recht genauen Kenntnis ihrer vertikalen Beschaffenheit.
 
 Hinter Breisach ging es über den Rhein.
 
+Zum Einkaufen.
+
+Faulmann hatte schon als Kind wenig Bemerkenswertes daran gefunden, dass man gelegentlich zum Einkaufen nach Frankreich fuhr. Erst sehr viel später war ihm aufgefallen, wie bemerkenswert es eigentlich war, daran so wenig bemerkenswert zu finden.
+
 Um den Übergang zu sichern, hatten die Franzosen auf der elsässischen Seite das Fort Mortier errichtet. Solange Breisach französisch war, rechnete man dort mit einem Gegner, der aus dem Elsass kam. Als Frankreich nach dem Frieden von Rijswijk 1697 Breisach wieder hergeben musste, behielt es das Fort. Es stand noch an der richtigen Stelle, sah allerdings in die falsche Richtung. Man drehte es gewissermaßen um.[^fort]
 
-Faulmann wollte nach Volgelsheim. Auf der Karte fand er dort, am Rande eines Einkaufszentrums, einen "Infanterie Raum". Knapp zweihundert Meter weiter residierten die Pandas.
+Faulmann wollte nach Volgelsheim. Auf der Karte fand er dort, am Rande eines Einkaufszentrums, einen "Infanterie Raum". Knapp zweihundert Meter weiter lag ein Restaurant.
 
 Das Einkaufszentrum hieß "Les Deux Rives". Die beiden Ufer.
 
@@ -95,45 +101,111 @@ Der Bäcker hatte eine Knetmaschine. Faulmann wäre im Leben nicht auf den Gedan
 
 Er sah noch eine Weile zu. Ihn interessierte inzwischen, woran der Mann erkannte, dass er sie ausschalten konnte.
 
+Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, die doch da oben schon stand, hier unten noch einmal eintrug.
+
+"Das ist eine andere."
+
+In den bisher vorliegenden Beispielen waren beide Nummern immer gleich gewesen.
+
+Für den Rest des Nachmittags hatte man zu tun. Meistens erfuhr man dabei auch noch allerhand über den Betrieb, in dem man sich seit geraumer Zeit recht gut auszukennen glaubte.
+
+Faulmann fragte sich, wie man es wohl anstellen müsste, dass die Maschine, der man am Vormittag so ausführlich erklärt hatte, was man brauchte, Gelegenheit bekam, am Nachmittag mitzukommen.
+
 Für den zweiten Monat würde Faulmann das Ladenlokal gern einer Übersetzerin überlassen. Man könnte den Satz, an dem sie gerade arbeitete, außen über der Scheibe anbringen. Auf dem Hinweg zum Markt läse man ihn. Auf dem Rückweg könnte man nachsehen, was aus ihm geworden war.
 
-## Was aus dem Ofen wurde
+Faulmann überlegte, welchen Satz er selbst an die Scheibe geschrieben hätte.
 
-Angenommen, jemand wäre im August auf dem Hinweg zum Markt an Faulmanns Fenster vorbeigekommen.
+"Wir sind in diesem Jahr viel unterwegs gewesen."
 
-Er hätte dort vermutlich gelesen, dass vier Tiere mit einer Restreichweite von hundertachtundvierzig Kilometern auf dem Parkplatz des Archäologischen Parks in [Xanten](../_posts/2026-08-22-xanten.md) eingetroffen waren.
+Er las ihn noch einmal.
 
-Auf dem Rückweg hätte er die vier vor dem Amphitheater der Colonia Ulpia Traiana angetroffen, in Begleitung eines römischen Centurios, auf der Suche nach [zwölf verschwundenen Eichenbalken](../_posts/2026-08-22-xanten-teil-2.md). Liora erkundigte sich gerade bei einem Händler, wie er es fertigbrachte, auf einem fahrenden Wagen zu backen.
+Wer war denn eigentlich *wir*?
 
-Das wäre allerdings ein recht ausgedehnter Marktbesuch gewesen.
+## 2026 oder die erste Person Plural
 
-Faulmann hatte im Sommer mit den anderen einen Ausflug nach Xanten machen wollen. Er hatte sich auf die Thermen gefreut, auf die Herberge und auf das mitgebrachte Essen. Dass er Wochen später noch einmal an einer bestimmten Stelle im Straßenlehm würde nachsehen müssen, welcher von mehreren Karren dort abgebogen war, hatte er bei der Abfahrt nicht gewusst.
+Im [vergangenen Dezember](../_posts/2025-12-23-rb.md) hatte Faulmann am Ende seines Jahresrückblicks Tee nachgegossen und nachgesehen, ob draußen noch alles stand.
 
-Der [Wagen mit dem Backofen](../_posts/2026-08-22-xanten-teil-3.md) war übrigens der falsche gewesen. Faulmann hatte ihn sehr gern.
+Mitte Januar starb sein Vater.
 
-Im September war er mit Keira in Köln gewesen. Von dem Tag war ihm unter anderem in Erinnerung geblieben, wie sie ein Problem gelöst hatten, das ihn gerade erst wieder in einem französischen Supermarkt beschäftigt hatte. Es gab zwei [Brioche-Sandwiches](../_posts/2026-09-19-ein-fenster-in-die-falsche-richtung.md), eines mit Rindfleisch, eines mit Austernpilzen. Sie hatten beide bestellt und quer durchgeschnitten. So bekam jeder ein halbes von jedem. Der Badische Undsatz hatte sich auch außerhalb seines ursprünglichen Verbreitungsgebiets bewährt.
+Es gibt da eine kleine grammatikalische Schwierigkeit, die einem die deutsche Sprache bei solchen Gelegenheiten zumutet. Man ruft zu Hause an, spricht mit einem und erkundigt sich im Laufe des Gesprächs, meist ziemlich weit am Anfang, wie es euch denn so geht.
 
-Eine Woche später stand er mit Laboria an einer Brücke und sah nach der [Dreisam](../_posts/2026-09-26-die-dreisam-war-nicht-da.md). Unten lagen helle Steine. Laboria ging ein Stück an der Brücke entlang, während er bei den Rädern blieb.
+**Euch.**
 
-Merkwürdig, dachte Faulmann. Er hätte jetzt aus dem Gedächtnis ziemlich genau angeben können, wo seine Schwester an jenem Nachmittag gestanden hatte. Wie die Dreisam an dieser Stelle aussah, wenn sie Wasser führte, hätte er erst auf einem Foto nachsehen müssen.
+Seit im Jahr zuvor seine Mutter gestorben war, fehlte ihm bei dieser Frage gelegentlich die zweite Person.
 
-Im November hatte er sich in Köln zum Schreiben ins Museum für Ostasiatische Kunst gesetzt. Von seinem Platz aus konnte er über den japanischen Garten hinweg in einen Baum sehen. Dort hing ein [Nest Asiatischer Hornissen](../_posts/2026-11-21-ein-unerwartetes-exponat.md). Er war an diesem Tag mit dem Schreiben zunächst ähnlich gut vorangekommen wie die beiden Herren in seinem Schaufenster.
+> Wie geht es euch? Man kann das jahrelang einen einzigen Menschen fragen. Der antwortet dann auch ganz selbstverständlich für zwei. Mit gewissen Einschränkungen allerdings. Wie es dem anderen nun im Einzelnen gehe, müsse man ihn schon selber fragen. Und dann hört man, ein wenig weiter weg, wie der Mensch, mit dem man eben noch telefoniert hat, dem anderen mitteilt, wer dran ist.
 
-Im alten Viadukt wohnte inzwischen eine Fledermaus namens Vesper. Sie las unter anderem den Kölner Stadt-Anzeiger. Aus der Zeitung hatte sie erfahren, [was die Stadt mit der Schließung eines Museums zu sparen gedachte](../_lucus/die-kosten-des-sparens.md). Was die Schließung kosten würde, hätte sie auch gern gelesen.
+Im Januar stand Faulmann in Köln vor einem [Gebetbuch aus Nordfrankreich](../_posts/2026-01-21-psalter.md). Siebenhundert Jahre alt, ungefähr. Er konnte auf einem Bildschirm darin blättern und hatte sich, wie es sich für einen halbwegs kulturinteressierten Bären gehört, vorgenommen, sich ein wenig mit dem Stundengebet zu beschäftigen.
 
-Und dann hatten sie im Faulwald angefangen, sich selbst zuzuhören.
+Am Rand saß ein Affe und spielte Dudelsack.
 
-Faulmann erinnerte sich noch an die eigentümliche Freude, mit der er zum ersten Mal auf einen Satz von Dachsbert gewartet hatte, dessen Wortlaut ihm vollständig bekannt war.
+Faulmann weiß heute noch, welches Instrument der Affe spielte. Bei den Psalmen müsste er nachsehen.[^affe]
 
-Bei der [Geschichte von den beiden Captains](../_posts/2026-11-01-der-captain-hat-die-bruecke-verlassen.md) hatte Dachsbert ihn einen ganzen Nachmittag lang mit Fragen über Jean-Luc Picard behelligt. Gegen Abend hatte er eingeräumt, er habe den Eindruck gehabt, Faulmann wolle gern von seinem Captain erzählen.
+Es wurde ein Jahr, in dem Faulmann ziemlich viel Zeit **am Rand** verbrachte. Am Rand eines Tagebaus beispielsweise. Dort hatte man aus dem, was man aus einem Loch herausgeholt hatte, einen veritablen Berg gemacht, die [Sophienhöhe](../_posts/2026-04-26-hambach.md). Oben war Wald. Der Bär aus dem Schwarzwald hatte auf dem Weg hinauf hinreichend Gelegenheit, sich über die Künstlichkeit einer solchen Landschaft Gedanken zu machen. Bis ihm einfiel, wo ein beträchtlicher Teil seines eigenen, vermeintlich so ursprünglichen Waldes inzwischen steckte. Unter anderem in Holland.
 
-"Außerdem", hatte Liora gesagt, "freut er sich seit Stunden auf dieses Gespräch."
+Mit dem **Rad** war er überhaupt wieder viel unterwegs gewesen. Mit dem Rad nach [Kommern](../_posts/2026-08-06-kommern.md), durchs [Naafbachtal](../_posts/2026-06-07-fabel.md), mit Laboria über den Kaiserstuhl. Der war, soweit Faulmann sich erinnerte, bei früheren Gelegenheiten erheblich weniger steil gewesen.
 
-Beim Lesen war Faulmann an dieser Stelle immer gleich bei dem Blick gewesen, den Dachsbert ihr über den Rand seiner Brille hinweg zuwarf. Beim Hören musste er warten, bis Liora ausgesprochen hatte.
+> Es gibt eine eigentümliche Maßeinheit für die Entfernung zweier Ortschaften voneinander. Sie besteht aus dem, was man zwischen ihnen zu Ende denken kann. Auf dem Fahrrad reicht es gelegentlich für eine recht anständige Revision der eigenen Weltanschauung. In der Gegenrichtung, bergab, gerade noch für ein "Ach, da war das".
 
-Er hörte sich die Stelle noch einmal an.
+Im Frühjahr hatten Mummrich und er sich darüber unterhalten, [was aus der Aufmerksamkeit wird](../_posts/2026-03-27-attention.md), wenn eine Maschine allmählich recht gut darin wird, herauszufinden, was einen interessiert. Das beschäftigte Faulmann noch immer. Zumal er die Maschinen mochte. Es hatte sich im Laufe des Jahres als ausgesprochen angenehm erwiesen, einer solchen Maschine abends um halb zwölf eine Frage zu stellen, deretwegen man um diese Uhrzeit selbst einen sehr guten Freund nur in Ausnahmefällen anrufen würde.
 
-## Heiligabend
+Bei Mummrich hätte man zunächst eine Gegenfrage bekommen.
+
+Gelegentlich hatte Faulmann hinterher erhebliche Schwierigkeiten, sich an die ursprüngliche Frage zu erinnern. Bei der Beschäftigung mit dem Einwand des Maulwurfs war ihm aufgefallen, dass er da offenbar seit Jahren von einer Voraussetzung ausging, über deren Zustandekommen er auf Nachfrage nur ausgesprochen dürftige Auskünfte hätte geben können.
+
+Die Maschine konnte das inzwischen auch. Man musste sie gelegentlich darum bitten.
+
+Mummrich tat es unaufgefordert.
+
+Im Mai hatte es im Wald nach [Feuer](../_posts/2026-05-29-flammen.md) gerochen. Wer sich die Mühe machte, einmal auf die andere Seite des Bergkamms zu gehen, konnte dort unter anderem erfahren, wie es um die Brunnen bestellt war. Dachsbert hatte sich vorgenommen, am nächsten Tag mit den Leuten zu reden. Zuerst über die Brunnen.
+
+Faulmann hatte in diesem Jahr oft an diesen Vorsatz denken müssen. Es war ihm selbst wiederholt gelungen, sich schon vor dem Frühstück derart ausgiebig mit den Äußerungen eines einzelnen, unangenehmen Menschen zu beschäftigen, dass für die vielen anderen, über die der sich geäußert hatte, erst einmal keine Zeit mehr blieb.
+
+> "Wir müssen miteinander reden", sagt man dann gern. Das *wir* lässt sich in solchen Sätzen erstaunlich weit ausdehnen. Beim Aufstehen, Schuheanziehen und Hingehen zieht es sich gewöhnlich wieder ein wenig zusammen.
+
+Überhaupt das **Wir**.
+
+In [Xanten](../_posts/2026-08-22-xanten.md) waren sie zu viert aus der Elektrokutsche gestiegen. Ein Bär, ein Dachs, eine Füchsin und ein Maulwurf. Ein paar Stunden später hatte Faulmann, wollte er erzählen, was *wir* an diesem Tag gemacht hatten, ein ziemliches Problem mit dem Personal.
+
+Gehörte der Händler dazu, der vor dem Amphitheater unter einer tönernen Haube Fladen buk? Sie hatten sich bei der Suche nach [zwölf Eichenbalken](../_posts/2026-08-22-xanten-teil-2.md) dummerweise eine Zeit lang an die Fahrspur seines Backofens gehalten. Der Mann hatte mit der ganzen Angelegenheit denkbar wenig zu tun. Andererseits hätte Faulmann es außerordentlich bedauert, wenn sie ihm nicht begegnet wären.
+
+Und die Leute, die das Brot gebracht hatten? Die Legionäre? Secundus? Die [sieben Männer](../_posts/2026-08-22-xanten-teil-3.md), die unter der Erde auf sie gewartet hatten?
+
+Aus dem Ausflug waren drei ziemlich lange Geschichten geworden. Auf den ersten Zeichnungen für einen Comic konnte man inzwischen nachsehen, wie die vier im Auto gesessen hatten. Darüber, wer wo gesessen hatte, hatte man sich bei der Anreise nach Xanten erheblich weniger Gedanken gemacht als später beim Zeichnen.[^auto]
+
+Im September war das mit dem Wir sehr einfach gewesen.
+
+Laboria und er waren durch den Seepark gefahren. Im Mai war er dort [allein unterwegs](../_posts/2026-05-25-freiburg.md) gewesen. Jetzt fuhr seine Schwester vor ihm, gelegentlich auch hinter ihm, und gegen Ende ihrer Tour hatten sie von einer Brücke aus gemeinsam die [Dreisam vermisst](../_posts/2026-09-26-die-dreisam-war-nicht-da.md).
+
+> Wenn ich schreibe, wir haben von der Brücke hinuntergesehen, sehe ich Laboria noch ein paar Schritte weitergehen. Ich selber stehe bei den Rädern. Vermutlich hat sie von da drüben etwas anderes gesehen als ich. Ich habe sie damals gar nicht gefragt.
+>
+> Und jetzt, wo ich mir die Stelle noch einmal vorstelle, sehe ich vor allem meine Schwester. Die kann sie von dort aus nun beim besten Willen nicht gesehen haben.
+
+Im Herbst bekam der Wald eine Fledermaus. Vesper wohnte im alten Viadukt, las Zeitung und rechnete gelegentlich nach. Unter anderem wollte sie wissen, [was es die Stadt Köln kosten würde, anderthalb Millionen Euro zu sparen](../_lucus/die-kosten-des-sparens.md). Eine Frage, die man in Köln offenbar auch nach eingehender Beschäftigung mit der zweiten Hälfte des Satzes noch stellen konnte.
+
+Und der Wald bekam **Stimmen**.
+
+Das war für Faulmann zunächst einmal eine ziemliche Überraschung. Er hätte nämlich, hätte man ihn gefragt, jederzeit beschworen, dass er seit geraumer Zeit sehr genau wusste, wie Dachsbert klang. Er wusste sogar, wie Dachsbert klang, wenn er sich vorgenommen hatte, sich unter gar keinen Umständen aufzuregen.
+
+Nun saß er da, hörte sich selbst und Dachsbert zu, wie sie sich über [Captain Jean-Luc Picard](../_posts/2026-11-01-der-captain-hat-die-bruecke-verlassen.md) unterhielten, und wartete auf Liora.
+
+"Außerdem", sagte Liora, "freut er sich seit Stunden auf dieses Gespräch."
+
+Es war ein ziemlich langer Abend gewesen. Sie hatten über Folter gesprochen, über die Würde eines künstlichen Lebewesens, über Angst, Freundschaft und die gelegentlich recht einsame Angelegenheit, anderer Meinung zu sein. Am Ende hatten sie die Tassen auf Jean-Luc Picard gehoben. Und auf Sir Patrick Stewart. Der ihn uns geschenkt hat.
+
+Wenn Faulmann sich die Geschichte noch einmal anhörte, schob er den kleinen Punkt auf dem Bildschirm meist ein Stück zu weit nach vorn. Dann musste er wieder zurück.
+
+Er wollte die Stelle hören, an der die Füchsin den Dachs verriet.
+
+> Man kann einem anderen einen ganzen Nachmittag lang Fragen stellen, weil man weiß, wie gern er davon erzählen möchte. Und sich selber schon seit Stunden auf das Gespräch freuen. Gut, wenn gelegentlich eine Füchsin dabeisitzt, die das mitbekommt.
+
+Faulmann las den Satz, den er in Gedanken auf die Schaufensterscheibe geschrieben hatte, noch einmal.
+
+"Wir sind in diesem Jahr viel unterwegs gewesen."
+
+Er ließ ihn stehen.[^wir]
+
+* * *
 
 In der Freiburger Backstube war inzwischen ein Blech voll geworden. Faulmann hatte den Augenblick verpasst, in dem der Bäcker die Knetmaschine ausgeschaltet hatte.
 
@@ -161,4 +233,10 @@ Faulmann drückte auf die Pause.
 
 [^wal]: Der [Blauwal](https://vm.baden-wuerttemberg.de/de/mobilitaet-verkehr/bahn-und-bus/oepnv-angebot-fuer-reisende/bahnnetze-in-baden-wuerttemberg/netz-13-schwarzwaldbahn) ist ein französischer Triebwagen der Baureihe X 73900. Die Pläne, auch die Strecke [zwischen Breisach und Colmar](https://www.swr.de/swraktuell/baden-wuerttemberg/freiburg/bahnverbindung-freiburg-colmar-scheitert-vorerst-an-hohen-kosten-100.html) wieder durchgehend befahrbar zu machen, wurden im August 2026 vorerst zurückgestellt.
 
-<!-- Redaktion, erste Fassung vom 25.12.2026. Quellen zur Charcot-Fußnote in der Materialsammlung. Literarische Setzungen vor Veröffentlichung abgleichen: Telefon im Staub, Baumgruppe, Gedanken des Vaters wegen, Bewegungen im Bad, Blech und Knetmaschine, früheres Zuhören und Schlussdialog. Flaschengröße prüfen. Straßburger Episode und konkrete Gerichte noch offen. -->
+[^affe]: Die Bezeichnung für solche kleinen, gelegentlich recht ausgelassenen Randzeichnungen lautet Drolerien. Über den [äußersten Streifen](../_posts/2026-02-08-rand2.md) gerieten Mummrich und Faulmann später noch einmal ins Gespräch.
+
+[^auto]: Die Archäologie hat es gelegentlich auch mit der Rekonstruktion einer Sitzordnung zu tun, für die sämtliche Beteiligten noch zur Verfügung stehen.
+
+[^wir]: In "Wir müssten eigentlich noch einkaufen" lässt sich die genaue Zahl der Personen, die sich später im Supermarkt aufhalten werden, grammatikalisch nicht ermitteln.
+
+<!-- Redaktion, zweite Fassung. Quellen zur Charcot-Fußnote in der Materialsammlung. Literarische Setzungen vor Veröffentlichung abgleichen: Telefon im Staub, Wegbeschreibung, Kindheitseinkäufe, Vater und Bahnhof, Bewegungen im Bad, Bäckerei, Nummernbeispiel, Telefonerinnerung, Schlussdialog. Flaschengröße prüfen. Straßburger Episode und konkrete Gerichte noch offen. -->
