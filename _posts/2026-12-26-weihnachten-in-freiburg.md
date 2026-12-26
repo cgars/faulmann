@@ -127,15 +127,21 @@ Faulmann sah zur Knetmaschine hinüber.
 
 Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
 
-Beim Programmieren gab es einen Augenblick, den Faulmann besonders mochte. Man hatte jemandem eine Weile bei der Arbeit zugesehen und sich schon überlegt, wie man ihm künftig ersparen könnte, unten auf der Seite noch einmal die Nummer einzutragen, die oben schon stand.
+Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem eine Weile bei der Arbeit zugesehen. Oben auf dem Bildschirm trug er eine Kundennummer ein. Weiter unten, zur beträchtlichen Verwunderung des Programmierers, noch einmal dieselbe.
 
-Wenn man Glück hatte, fragte man vorher noch einmal nach.
+Im Programm fand sich die Angelegenheit ebenfalls zweimal. Man konnte nun die betreffenden Zeilen markieren, mit der rechten Maustaste darauf klicken und unter "Refactor" allerhand Nützliches veranlassen. Faulmann hatte vor, das zweite Feld künftig vom Programm mit der Nummer aus dem ersten ausfüllen zu lassen.
+
+Es empfahl sich, solange die Zeilen noch blau waren, den Menschen neben sich zu fragen, weshalb er denn da unten noch einmal dieselbe Nummer eintrug.
 
 "Das ist eine ganz andere."
 
-In sämtlichen Fällen, die man sich bis dahin gemeinsam angesehen hatte, waren die beiden Nummern gleich gewesen.
+Faulmann sah noch einmal nach. Auch bei den Aufträgen, die sie sich am Vormittag angesehen hatten, waren die beiden Nummern ausnahmslos gleich gewesen.
 
-"Und wann sind die verschieden?"
+"Oben steht, wer bestellt hat. Unten steht, wer die Rechnung kriegt."
+
+Faulmann klickte neben die blauen Zeilen.
+
+"Und woher wissen Sie, wer die Rechnung kriegt?"
 
 Für den Rest des Nachmittags hatte man zu tun. Meistens erfuhr man dabei auch noch allerhand über den Betrieb, in dem man sich seit geraumer Zeit recht gut auszukennen glaubte.
 
