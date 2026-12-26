@@ -119,15 +119,15 @@ Er hatte in seinem Leben verhältnismäßig wenig Software angetroffen, bei der 
 
 Nun konnte man ihr auf Deutsch erklären, was man gern hätte, ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
 
-Faulmann musste an die Backmischung denken. Sie versetzte auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
+Faulmann musste an Backmischungen denken. Sie versetzte auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
 
 Faulmann sah zur Knetmaschine hinüber.
 
 Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
 
-Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, die doch da oben schon stand, hier unten noch einmal eintrug.
+Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, diese Variable oder diese 10 tausen zeilen code,  die doch da oben schon einaml standen, hier unten noch einmal eintrug.
 
-"Das ist eine andere."
+"Das ist eine ganz andere." war die vorgesehen Antwort bavor man die Zeile(n) markierte uhnd auf Refactor klickte (bzw Super-l a a drückte)
 
 In den bisher vorliegenden Beispielen waren beide Nummern immer gleich gewesen.
 
