@@ -104,7 +104,7 @@ Später saß er bei "Zeit für Brot" und trank noch einen Kaffee. Der erste war 
 
 Im Sommer war er in [Kommern]({% post_url 2026-08-08-kommern-teil-2 %}) die Stufen in eine alte Backstube hinuntergegangen. Unten hatte die Hitze in den Wänden gesessen. Auf langen Brettern lagen die runden, hellen Brote und gingen. In seinem Rucksack lag schon ein fertig gebackener Laib. Er erinnerte sich noch, dass er damals, vom Radfahren und von der Hitze draußen ohnehin schon reichlich warm, erstaunlich lange in dieser Backstube geblieben war.
 
-Jetzt saß er im Dezember in Freiburg und sah wieder dabei zu, wie aus Teig allmählich Brot wurde.
+Jetzt saß er im Dezember in Freiburg und sah wieder einem Teig beim *geworden zu werden* zu.
 
 Faulmann überlegte, ob man eigentlich für ein paar Wochen eines der leer stehenden Ladenlokale in der Innenstadt mieten könnte. Zwei Schreibtische ans Fenster, die Bildschirme ein wenig schräg, damit man von draußen mitlesen konnte. Hinten eine Kaffeemaschine. Die Aufschrift auf der Scheibe stellte er sich in einer dieser schönen, leicht unregelmäßigen Schriften vor, für die man heute eine Lizenz erwerben kann.
 
