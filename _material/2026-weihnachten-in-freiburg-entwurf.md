@@ -189,7 +189,11 @@ Später fehlten der Legion [zwölf Eichenbalken](../_posts/2026-08-22-xanten-tei
 >
 > Es ist ein wenig beunruhigend, wie gut er sich inzwischen an den Teil des Ausflugs erinnert, den er sich hinterher ausgedacht hat.
 
-Im September stand er mit Laboria im Liliental. Dort war er vor vielen Jahren einmal zu einer Hochzeit eingeladen gewesen. Er hatte sich an einen nächtlichen Spaziergang mit einem der Gäste erinnert, dem Freund der sogeannten besten Freundinn seiner damaligen Freundinn (war das dann seine beste Freundinn?), den er damals kaum kannte und mit dem er sich, kaum waren die beiden ein paar Schritte vom Fest weg, merkwürdig gut verstanden hatte (was vielleicht darn lag das sie eh alles voneinander wussen was die jeweilig zustäündigen Freundinnen sich gegenseitig erzählten was naturgemäs unhjgefähr alles war...).
+Im September stand er mit Laboria im Liliental. Dort war er vor vielen Jahren einmal zu einer Hochzeit eingeladen gewesen. Er erinnerte sich an einen nächtlichen Spaziergang mit dem damaligen Freund der besten Freundin seiner damaligen Freundin. Aus der Perspektive des anderen war Faulmann übrigens genau dasselbe.
+
+Die beiden kannten sich kaum und verstanden sich, kaum dass sie sich ein paar Schritte von der Hochzeitsgesellschaft entfernt hatten, ausgesprochen gut.[^komma]
+
+Bei näherer Betrachtung war das vielleicht auch gar nicht so verwunderlich. Die beiden wussten vermutlich längst eine ganze Menge voneinander. Zumindest all das, was die jeweils zuständigen Freundinnen einander über sie erzählten. Das dürfte seinerzeit, soweit Faulmann die beiden kannte, ungefähr alles gewesen sein.
 
 Was aus ihm geworden war, wusste Faulmann nicht. Worüber sie gesprochen hatten, auch nicht mehr so genau.
 
@@ -258,5 +262,7 @@ Laboria fing ein Stück weiter vorn an.
 [^affe]: Die Bezeichnung für solche kleinen, gelegentlich recht ausgelassenen Randzeichnungen lautet Drolerien. Über den [äußersten Streifen](../_posts/2026-02-08-rand2.md) gerieten Mummrich und Faulmann später noch einmal ins Gespräch.
 
 [^volgelsheim]: Die [Gemeinde Volgelsheim](https://www.volgelsheim.fr/Votre-commune/Presentation/Histoire-patrimoine.html) führt den Ortsnamen auf einen merowingischen Herrn namens Folcoald zurück. Mit Vögeln hat der Ortsname demnach nichts zu tun.
+
+[^komma]: "Die beiden kannten sich kaum und verstanden sich kaum ..." Man beachte, was ein einzelnes Komma für die zwischenmenschlichen Beziehungen zu leisten vermag. Chapeau!
 
 <!-- Redaktion, fünfte Fassung. Quellen zur Charcot-Fußnote in der Materialsammlung. Vor Veröffentlichung abgleichen: Beobachtungen am Imbiss, Kindheitseinkäufe, Joghurt und Biergröße, Lokbild, Thermalbad, Markt und Bäckerin, Nummernbeispiel, Fotos, Kopfhörer und Schlussdialog. Straßburger Episode und Menü bleiben offen. -->
