@@ -127,21 +127,11 @@ Faulmann sah zur Knetmaschine hinüber.
 
 Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
 
-Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem eine Weile bei der Arbeit zugesehen. Oben auf dem Bildschirm trug er eine Kundennummer ein. Weiter unten, zur beträchtlichen Verwunderung des Programmierers, noch einmal dieselbe.
+Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, diese Variable oder diese 10.000 Zeilen Code, die doch da oben schon einmal standen, hier unten noch einmal eintrug.
 
-Auch im Programm gab es die Kundennummer zweimal. Zwei Variablen, jede mit einem eigenen Namen. Faulmann hatte schon die Zeilen markiert, in denen die zweite vorkam. Er wollte überall dort die erste verwenden. Für derlei Aufräumarbeiten gab es ein eigenes Menü. "Refactor" stand darüber.
+"Das ist eine ganz andere" war die vorgesehene Antwort, bevor man die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
 
-Es empfahl sich, solange die Zeilen noch blau waren, den Menschen neben sich zu fragen, weshalb er denn da unten noch einmal dieselbe Nummer eintrug.
-
-"Das ist eine ganz andere."
-
-Faulmann sah noch einmal nach. Auch bei den Aufträgen, die sie sich am Vormittag angesehen hatten, waren die beiden Nummern ausnahmslos gleich gewesen.
-
-"Oben steht, wer bestellt hat. Unten steht, wer die Rechnung kriegt."
-
-Faulmann klickte neben die blauen Zeilen.
-
-"Und woher wissen Sie, wer die Rechnung kriegt?"
+In den bisher vorliegenden Beispielen waren beide Nummern immer gleich gewesen.
 
 Für den Rest des Nachmittags hatte man zu tun. Meistens erfuhr man dabei auch noch allerhand über den Betrieb, in dem man sich seit geraumer Zeit recht gut auszukennen glaubte.
 
