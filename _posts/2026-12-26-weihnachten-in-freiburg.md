@@ -34,9 +34,13 @@ Für den Einkauf des Weihnachtsessens reiste man ins Elsass. Faulmann fuhr mit d
 
 Bei Breisach ging es über den Rhein. Zum Einkaufen! Wie bemerkenswert ist das eigentlich, daran so wenig bemerkenswert zu finden?
 
-Auf der elsässischen Seite hatten die Franzosen einst das Fort Mortier errichtet, um die Brücke nach Breisach zu sichern. Faulmann hatte sich die Anlage zunächst verkehrt herum vorgestellt. Er war, wie er das seit seiner Kindheit tat, in Gedanken von Freiburg aus über die Brücke gefahren. Die Franzosen hatten sich seinerzeit vor allem für den Verkehr in der Gegenrichtung interessiert.
+Auf der elsässischen Seite der Brücke hatten die Franzosen seinerzeit ein Fort errichtet. Faulmann hätte es mit Blick auf Breisach gebaut. Das Fort Mortier sah ins Elsass.
 
-Breisach gehörte damals zu Frankreich. Wer vom Elsass her über die Brücke in die Stadt wollte, musste am Fort vorbei. Als Frankreich nach dem Frieden von Rijswijk 1697 Breisach wieder hergeben musste, behielt es das Fort. Es stand noch an der richtigen Stelle, sah allerdings in die falsche Richtung. Man drehte es gewissermaßen um.[^fort]
+Faulmann hatte den Fehler gemacht, die kaiserlichen Truppen, wie er das von sich selber gewohnt war, von Freiburg aus anreisen zu lassen. Die waren aber gelegentlich schon im Elsass. Im Januar 1675 beispielsweise bei Türkheim, von Breisach aus gesehen ein Stück hinter Colmar.
+
+Breisach selbst gehörte damals zu Frankreich. Um den Franzosen dort den Nachschub aus dem Elsass abzuschneiden, brauchte man von Colmar aus nicht einmal über den Rhein. Es genügte, sich des elsässischen Endes der Brücke zu bemächtigen.
+
+Nach dem Frieden von Rijswijk 1697 mussten die Franzosen Breisach wieder hergeben. Das Fort behielten sie. Da man nun mit Besuch aus Breisach zu rechnen hatte, baute man es um. Es sah jetzt, wie von Faulmann vorgesehen, auf Breisach.[^fort]
 
 Drüben lag Volgelsheim. Faulmann musste den Namen ein zweites Mal lesen. Bis eben war er der festen Überzeugung gewesen, die Ortschaft heiße Vogelsheim. Woher sich das erste l auf einmal so weit nach vorn gedrängelt hatte, ließ sich später dank der recht ausführlichen Beschäftigung der Gemeinde mit ihrer eigenen Vergangenheit ein Stück weit klären. Der Ort hatte es schon 739. Damals hieß er noch Folcoaldesheim.[^volgelsheim]
 
@@ -261,7 +265,7 @@ Laboria fing ein Stück weiter vorn an.
 
     Ob die Straße in Volgelsheim nach einem seiner Schiffe benannt wurde, ließ sich nicht ermitteln.
 
-[^fort]: Die [Gemeinde Volgelsheim](https://www.volgelsheim.fr/Votre-commune/Presentation/Histoire-patrimoine.html) beschreibt den Umbau des Fort Mortier nach dem Frieden von Rijswijk als ein regelrechtes "retournement". Der [Infanterieunterstand beim Einkaufszentrum](https://mapcarta.com/de/W724415073) ist ein anderes Bauwerk.
+[^fort]: 1675 erhielt das Fort Mortier annähernd seine endgültige Form. Am 5. Januar desselben Jahres schlug Turenne bei [Türkheim](https://www.turckheim.fr/patrimoine/) die kaiserlichen und brandenburgischen Truppen. Die [Gemeinde Volgelsheim](https://www.volgelsheim.fr/Votre-commune/Presentation/Histoire-patrimoine.html) beschreibt den Umbau des Fort Mortier nach dem Frieden von Rijswijk als ein regelrechtes "retournement". Der [Infanterieunterstand beim Einkaufszentrum](https://mapcarta.com/de/W724415073) ist ein anderes Bauwerk.
 
 [^gare]: Das [französische Denkmalinventar](https://pop.culture.gouv.fr/notice/merimee/IA68005177) führt unter den Nebengebäuden die Militärbäckerei auf. Von der gelegentlichen Beschäftigung des Bahnhofs beim Film erzählt der [Chemin de Fer Touristique du Rhin](https://www.ried-express-cftr.fr/lagare.html).
 
