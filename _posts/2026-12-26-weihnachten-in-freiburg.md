@@ -129,7 +129,7 @@ Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres
 
 Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem eine Weile bei der Arbeit zugesehen. Oben auf dem Bildschirm trug er eine Kundennummer ein. Weiter unten, zur beträchtlichen Verwunderung des Programmierers, noch einmal dieselbe.
 
-Im Programm fand sich die Angelegenheit ebenfalls zweimal. Man konnte nun die betreffenden Zeilen markieren, mit der rechten Maustaste darauf klicken und unter "Refactor" allerhand Nützliches veranlassen. Faulmann hatte vor, das zweite Feld künftig vom Programm mit der Nummer aus dem ersten ausfüllen zu lassen.
+Auch im Programm gab es die Kundennummer zweimal. Zwei Variablen, jede mit einem eigenen Namen. Faulmann hatte schon die Zeilen markiert, in denen die zweite vorkam. Er wollte überall dort die erste verwenden. Für derlei Aufräumarbeiten gab es ein eigenes Menü. "Refactor" stand darüber.
 
 Es empfahl sich, solange die Zeilen noch blau waren, den Menschen neben sich zu fragen, weshalb er denn da unten noch einmal dieselbe Nummer eintrug.
 
