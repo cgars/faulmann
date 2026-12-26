@@ -1,5 +1,7 @@
 # Weihnachten in Freiburg
 
+![Faulmann und Laboria blättern am Weihnachtsbaum im Familienalbum. Laboria zeigt auf eine Dampflok. Vor dem Fenster liegt der Garten im Abendlicht.](../assets/img/posts/2026-weihnachten-in-freiburg/cover.png)
+
 Als Faulmann aufwachte, wusste er, wie der Traum weiterging.
 
 Das war insofern bemerkenswert, als er sich am Abend zuvor nicht einmal daran erinnert hätte, diesen Traum überhaupt schon einmal geträumt zu haben. Er kannte auch die Stelle, an der er gewöhnlich aufwachte. Diesmal war er etwas früher dran.
