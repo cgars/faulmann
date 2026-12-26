@@ -121,7 +121,7 @@ Man hatte ganze Bibliotheken angelegt, um den Programmierern zu ersparen, von Ha
 
 Nun konnte man ihr auf Deutsch erklären, was man gern hätte, ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
 
-Faulmann musste an Backmischungen denken. Auf die Frage, ob man den Kuchen selber gebacken habe, konnte man vollkommen wahrheitsgemäß mit Ja antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
+Faulmann musste an Backmischungen denken. Sie versetzten auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
 
 Faulmann sah zur Knetmaschine hinüber.
 
