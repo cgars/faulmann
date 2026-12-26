@@ -135,45 +135,43 @@ Faulmann holte sein Telefon aus der Jackentasche. Am 23. Dezember des [vergangen
 
 ## 2026 - Ein Jahr mit Zwischenräumen
 
-Der Januar lag, von Freiburg aus gesehen, sehr weit weg.
+Der Januar lag, vom Dezember in Freiburg aus gesehen, sehr weit weg.
 
 Faulmann fuhr mit dem Daumen rückwärts durch das Jahr. Die Bilder liefen erst einzeln, dann in ganzen Streifen an ihm vorbei. Im August wurde es für längere Zeit römisch. Ein Stück weiter oben kam sehr viel Grün, dann Schnee, dann Essen. Er war zu weit. Das Essen gehörte noch zu Weihnachten im vergangenen Jahr.
 
-Ein wenig zurück.
+Ein wenig vorwärts.
 
 Da saß der Affe.
 
-Im Museum Schnütgen hatte man im Winter ein [Gebetbuch aus Nordfrankreich](../_posts/2026-01-21-psalter.md) ausgestellt. Psalmen, Stundengebete, feine Schrift, farbige Initialen, aus denen Ranken wuchsen. In den Ranken hatte sich, vor reichlich siebenhundert Jahren, allerhand Getier niedergelassen. Unter anderem ein Affe mit einem Dudelsack.[^affe]
+Im Museum Schnütgen hatte man im Winter das neu erworbene [Gebetbuch aus Nordfrankreich](../_posts/2026-01-21-psalter.md) ausgestellt. Psalmen, Stundengebete, feine Schrift, farbige Initialen, aus denen Ranken wuchsen. In den Ranken hatte sich, vor reichlich siebenhundert Jahren, allerhand Getier niedergelassen. Unter anderem ein Affe mit einem Dudelsack.[^affe]
 
 Faulmann erinnerte sich wieder an die Haltestelle, an der er das Plakat gesehen hatte. An das kühle Licht in der alten Kirche. An das Vergnügen, auf dem Bildschirm neben der Vitrine umblättern zu dürfen.
 
 > Er hätte, wäre er heute Morgen nach dem Januar gefragt worden, von alledem vermutlich nichts erzählt.
 >
-> Und nun war er ganz froh, dass es in diesem Januar auch einen Vormittag gegeben hatte, an dem er in Köln vor einer Vitrine gestanden und sich gefragt hatte, wie man wohl mit einer so kurzen Affenschnauze einen Dudelsack aufblies.
+> Und nun war er ganz froh, dass es in diesem Januar im Rückblick auch einen Vormittag gegeben hatte, an dem er in Köln vor einer Vitrine gestanden und sich gefragt hatte, wie man wohl mit einer so kurzen Affenschnauze einen Dudelsack aufblies.
 
-Mit dem Frühjahr wurden die Abstände zwischen den Bildern wieder kleiner. Faulmann fuhr **Rad**.
+Mit dem Frühjahr wurden die Abstände zwischen den Bildern wieder kleiner. Faulmann fuhr auch **Rad**.
 
 Wer seine Aufnahmen aus dem Rheinland der Reihe nach durchging, konnte gelegentlich einem Wald beim Näherkommen zusehen. Erst lag er als schmaler dunkler Streifen hinter einem Feld. Dann sah man einzelne Bäume, einen Hochsitz, den hellen Weg, der zwischen den Stämmen verschwand. Vom Wald selber gab es oft erstaunlich wenig. Dort war es kühl, es roch gut, der Boden federte ein wenig und Faulmann fuhr.
 
-Im April war er auf die [Sophienhöhe](../_posts/2026-04-26-hambach.md) hinaufgefahren. Oben stand er im Grau und versuchte, in das Loch zu schauen, aus dem man den Berg geholt hatte. Zu seinen Füßen lag irgendwo der Tagebau Hambach. Ringsum wuchs Wald. Der Bär aus dem Schwarzwald hatte auf dem Weg nach oben allerhand Überlegungen zur Künstlichkeit einer solchen Landschaft angestellt, bis ihm einfiel, wie viel von seinem eigenen Wald man seinerzeit den Rhein hinuntergeflößt hatte.
+Im April war er auf die [Sophienhöhe](../_posts/2026-04-26-hambach.md) hinaufgefahren. Oben stand er im Grau und versuchte, in das Loch zu schauen, aus dem man den Berg geholt hatte. Zu seinen Füßen lag irgendwo der Tagebau Hambach. Ringsum wuchs Wald. Der Bär aus dem schwarzen Wald hatte auf dem Weg nach oben allerhand Überlegungen zur Künstlichkeit einer solchen Landschaft angestellt, bis ihm einfiel, wie viel von seinem eigenen Wald man seinerzeit den Rhein hinuntergeflößt hatte.
 
 Im Mai war er wieder [in Freiburg](../_posts/2026-05-25-freiburg.md) gewesen. Es gab Bilder vom Rosskopf, von St. Ottilien und von den Wegen, auf denen er früher mit großer Selbstverständlichkeit unterwegs gewesen war. Jetzt blieb er stehen, fotografierte eine Wegbiegung und versuchte zu Hause, jemandem zu erklären, was es ausgerechnet mit dieser Wegbiegung auf sich hatte.
 
-> Es ist ein bisschen misslich mit der alten Heimat. Man kann einen Ortsfremden an die schönsten Stellen führen, ihm das Münster zeigen, die Altstadt, den Blick vom Schlossberg über die Rheinebene bis zu den Vogesen. Und ausgerechnet da, wo man selber gern noch einen Augenblick bleiben würde, steht man dann vor irgendeiner Hecke. Früher ging es da durch.
+> Es ist ein bisschen misslich mit der alten Heimat. Man kann einen Ortsfremden virtuell an die schönsten Stellen führen, ihm das Münster zeigen, die Altstadt, den Blick vom Schlossberg über die Rheinebene bis zu den Vogesen. Und ausgerechnet da, wo man selber gern noch einen Augenblick bleiben würde, steht man dann vor irgendeiner Hecke. Früher ging es da durch.
 
-Im Wald hatten Mummrich und er sich im Frühjahr über [Aufmerksamkeit](../_posts/2026-03-27-attention.md) unterhalten. Inzwischen konnte Faulmann sich mit einer Maschine einen ganzen Abend lang über eine Frage unterhalten, deretwegen er um halb zwölf selbst einen sehr guten Freund nur in Ausnahmefällen angerufen hätte. Das kam ihm, der um diese Zeit noch außerordentlich viele Fragen hatte, sehr entgegen.
+Im Wald hatten Mummrich und er sich im Frühjahr über [Aufmerksamkeit](../_posts/2026-03-27-attention.md) unterhalten. Inzwischen konnte Faulmann sich mit einer Maschine einen ganzen Abend lang über eine Frage unterhalten, deretwegen er um halb zwölf selbst einen sehr guten Freund nur in Ausnahmefällen angerufen hätte. Das kam ihm, der um diese Zeit noch außerordentlich viele Theman zu Diskutieren hatte, sehr entgegen.
 
 Gelegentlich, wenn die Maschine und er einander nach längerem Gedankenaustausch wieder einmal ausgesprochen vernünftig fanden, vermisste er das leise Geräusch, mit dem Meister Mummrich seine Lampe auf dem Waldtisch ein Stück zur Seite schob, um Platz für ein Blatt Papier zu machen.
 
 Das konnte noch einmal dauern.
 
-Im Mai roch es auf der Lichtung nach [Rauch](../_posts/2026-05-29-flammen.md). Dachsbert wollte am nächsten Morgen mit den Leuten reden. Über die Brunnen zuerst.
-
-Faulmann hatte sich im Laufe dieses Jahres mehr als einmal dabei ertappt, dass er noch vor dem Frühstück recht genau darüber unterrichtet war, was ein einzelner unangenehmer Mensch am Vorabend über eine größere Anzahl anderer Menschen gesagt hatte. Von denen wusste er bis dahin wenig. Manchmal hatte er, bis der Kaffee durchgelaufen war, sogar schon die ersten drei Stellungnahmen zu der Frage gelesen, ob der betreffende Mensch das so hatte sagen dürfen.
+Im Mai roch es auf der Lichtung ausserdem nach [Rauch](../_posts/2026-05-29-flammen.md). Dachsbert wollte am nächsten Morgen mit den Leuten reden. Über die Brunnen zuerst.
 
 > Was wohl aus den Brunnen geworden war?
 
-Im Sommer fuhr er durchs [Naafbachtal](../_posts/2026-06-07-fabel.md) und von Euskirchen nach [Kommern](../_posts/2026-08-06-kommern.md). Zweiunddreißig Grad, ein Laib Brot im Rucksack und ein Museum, in dem man von einem Jahrhundert ins andere zu Fuß gehen konnte. In einem der Häuser hatte ihm eine Verkäuferin die schadhafte Stelle an einem alten Schrank gezeigt. Zwischen dem Holz und dem Glas löste sich die Verbindung. Es gab wohl kaum noch jemanden, der das wieder so hinbekam.
+Im Sommer fuhr er durchs [Naafbachtal](../_posts/2026-06-07-fabel.md) (sollten wir das Haus erwähne?) und von Euskirchen nach [Kommern](../_posts/2026-08-06-kommern.md). Zweiunddreißig Grad, ein Laib Brot im Rucksack und ein Museum, in dem man von einem Jahrhundert ins andere zu Fuß gehen konnte. In einem der Häuser hatte ihm eine Verkäuferin,in die er sich deshalb spontan verliebt hatte, die schadhafte Stelle an einem alten Schrank gezeigt. Zwischen dem Holz und dem Glas löste sich die Verbindung. Es gab wohl kaum noch jemanden, der das wieder so hinbekam.
 
 Faulmann sah vom Telefon auf. In seinem Freiburger Ladenlokal hätte er ganz gern einen Nachmittag lang den Mann gehabt, der das konnte.
 
@@ -191,11 +189,11 @@ Später fehlten der Legion [zwölf Eichenbalken](../_posts/2026-08-22-xanten-tei
 >
 > Es ist ein wenig beunruhigend, wie gut er sich inzwischen an den Teil des Ausflugs erinnert, den er sich hinterher ausgedacht hat.
 
-Im September stand er mit Laboria im Liliental. Dort war er vor vielen Jahren einmal zu einer Hochzeit eingeladen gewesen. Er hatte seiner Schwester von einem nächtlichen Spaziergang mit einem der Gäste erzählt, einem Mann, den er damals kaum kannte und mit dem er sich, kaum waren die beiden ein paar Schritte vom Fest weg, merkwürdig gut verstanden hatte.
+Im September stand er mit Laboria im Liliental. Dort war er vor vielen Jahren einmal zu einer Hochzeit eingeladen gewesen. Er hatte sich an einen nächtlichen Spaziergang mit einem der Gäste erinnert, dem Freund der sogeannten besten Freundinn seiner damaligen Freundinn (war das dann seine beste Freundinn?), den er damals kaum kannte und mit dem er sich, kaum waren die beiden ein paar Schritte vom Fest weg, merkwürdig gut verstanden hatte (was vielleicht darn lag das sie eh alles voneinander wussen was die jeweilig zustäündigen Freundinnen sich gegenseitig erzählten was naturgemäs unhjgefähr alles war...).
 
 Was aus ihm geworden war, wusste Faulmann nicht. Worüber sie gesprochen hatten, auch nicht mehr so genau.
 
-Den Weg hätte er ihr zeigen können.
+Den Weg hätte er Laboria hingegen zeigen können.
 
 Später fehlte unter einer Brücke die [Dreisam](../_posts/2026-09-26-die-dreisam-war-nicht-da.md).
 
@@ -209,7 +207,7 @@ Im November saß er in Köln im Museum für Ostasiatische Kunst und wollte schre
 
 Im alten Viadukt wohnte inzwischen eine Fledermaus. Sie hieß Vesper, las unter anderem den Kölner Stadt-Anzeiger und hatte sich neulich erkundigt, [was es die Stadt wohl kosten würde, anderthalb Millionen Euro zu sparen](../_lucus/die-kosten-des-sparens.md).
 
-Und irgendwo im Laufe des Herbstes hatte der Wald angefangen, sich selbst zuzuhören.
+Und irgendwo im Laufe des Herbstes hatte der Wald angefangen, sich selbst zuzuhören. Quasi als Übung führ einen Floh(r) den ihm jemand ins Ohr gesetzt hatte.
 
 Faulmann nahm die Kopfhörer aus der Jackentasche.
 
@@ -229,11 +227,11 @@ Faulmann ließ die Geschichte bis zum Ende laufen.
 
 * * *
 
-Als er die Kopfhörer wieder aus den Ohren nahm, war es im Laden auf einmal ausgesprochen lebhaft. Eine Tasse klapperte auf einer Untertasse, jemand zog einen Stuhl über den Boden. Hinter der Scheibe lagen in ordentlichen Reihen die hellen Teiglinge.
+Als er die Kopfhörer wieder aus den Ohren nahm, war es im Brot Laden auf einmal ausgesprochen lebhaft. Eine Tasse klapperte auf einer Untertasse, jemand zog einen Stuhl über den Boden. Hinter der Scheibe lagen in ordentlichen Reihen die hellen Teiglinge.
 
 Er hatte den Augenblick verpasst, in dem die Bäckerin die Knetmaschine ausgeschaltet hatte.
 
-Am Abend saßen Laboria und er wieder in dem alten Haus in Freiburg. Sie hatten in den letzten Wochen einiges von dem, was sie in den Schubladen, in Briefen, auf den Rückseiten von Bildern und gelegentlich auch in Straßburg gefunden hatten, zusammengetragen. "In Gedanken neben dir" hieß die Geschichte inzwischen. An diesem Abend hörten sie sie zum ersten Mal gemeinsam.
+Am Abend saßen Laboria und er wieder in dem alten Haus in Freiburg. Sie hatten in den letzten Monaten  einiges von dem, was sie in den Schubladen, in Briefen, auf den Rückseiten von Bildern und gelegentlich auch was jemand in Straßburg Kiel oder im Ermlanbd gefunden hatten, zusammengetragen. "In Gedanken neben dir" hieß die Geschichte inzwischen. An diesem Abend hörten sie sie zum ersten Mal gemeinsam.
 
 An einer Stelle meinte Laboria, das sei doch anders gewesen.
 
