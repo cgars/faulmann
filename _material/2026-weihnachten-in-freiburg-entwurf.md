@@ -16,19 +16,21 @@ Mit dem Schlafen verhielt es sich offenbar ähnlich.
 
 ## Die beiden Ufer
 
-In den Tagen vor Weihnachten gab es in Freiburg einiges zu erledigen. Faulmann aß, nach dem Chirstbaumerwerb mit Laboria beim Inder vor dem toom-Baumarkt.
+In den Tagen vor Weihnachten gab es in Freiburg einiges zu erledigen. Nach dem Christbaumerwerb aßen Laboria und Faulmann beim Inder vor dem toom-Baumarkt.
 
-Er mochte diese kleinen Küchen, bei denen man schon während des Wartens einen recht guten Überblick über die Bestellungen seiner Mitmenschen bekam. Heute war der Stand Leer und die zwei darin werkelnden wirkten übberascht über Kunden. Faulmann nahm einfach einmal alle vorspeisen, Laboria das Dosa (und damit bnahm Faulmann einmal alle vorspeisen und ein drittel Dosa) 
+Er mochte diese kleinen Küchen, bei denen man schon während des Wartens einen recht guten Überblick über die Bestellungen seiner Mitmenschen bekam. Heute allerdings standen nur Laboria und er davor. Die beiden, die im Stand werkelten, wirkten ein wenig überrascht über die Kundschaft. Faulmann nahm einfach einmal alle Vorspeisen, Laboria das Dosa (und damit nahm Faulmann einmal alle Vorspeisen und ein Drittel Dosa).
 
-Für den Einkauf des Weihnachtsessen reiste man ins Elsass. Man  fuhr mit der Elektrokutsche nach Westen. Einige der Wege, auf denen er jetzt unterwegs war, war er zuletzt vor Jahren mit dem Fahrrad gefahren. Das hatte eine eigentümliche Verschiebung der Entfernungsverhältnisse zur Folge. Ortschaften, zwischen denen seiner Erinnerung nach durchaus nennenswerte Teile eines ausfürlichen Gedanknesn gelegen hatten, befanden sich plötzlich in unmittelbarer Nachbarschaft.
+Für den Einkauf des Weihnachtsessens reiste man ins Elsass. Faulmann fuhr mit der Elektrokutsche nach Westen. Einige der Wege, auf denen er jetzt unterwegs war, war er zuletzt vor Jahren mit dem Fahrrad gefahren. Das hatte eine eigentümliche Verschiebung der Entfernungsverhältnisse zur Folge. Ortschaften, zwischen denen seiner Erinnerung nach durchaus nennenswerte Teile eines ausführlichen Gedankens gelegen hatten, befanden sich plötzlich in unmittelbarer Nachbarschaft.
 
-Bei  Breisach ging es über den Rhein. Zum Einkaufen! Wie bemerkenswert ist das eigentlich daran so wenig bemerkenswert zu finden? 
+Bei Breisach ging es über den Rhein. Zum Einkaufen! Wie bemerkenswert ist das eigentlich, daran so wenig bemerkenswert zu finden?
 
-Um den Übergang zu sichern, hatten die Franzosen auf der elsässischen Seite hier einst das Fort Mortier errichtet. Solange Breisach französisch war, rechnete man dort mit einem Gegner, der aus dem Elsass kam (wieso denn das zum geier). Als Frankreich nach dem Frieden von Rijswijk 1697 Breisach wieder hergeben musste, behielt es das Fort. Es stand noch an der richtigen Stelle, sah allerdings in die falsche Richtung. Man drehte es gewissermaßen um.[^fort]
+Auf der elsässischen Seite hatten die Franzosen einst das Fort Mortier errichtet, um die Brücke nach Breisach zu sichern. Faulmann hatte sich die Anlage zunächst verkehrt herum vorgestellt. Er war, wie er das seit seiner Kindheit tat, in Gedanken von Freiburg aus über die Brücke gefahren. Die Franzosen hatten sich seinerzeit vor allem für den Verkehr in der Gegenrichtung interessiert.
+
+Breisach gehörte damals zu Frankreich. Wer vom Elsass her über die Brücke in die Stadt wollte, musste am Fort vorbei. Als Frankreich nach dem Frieden von Rijswijk 1697 Breisach wieder hergeben musste, behielt es das Fort. Es stand noch an der richtigen Stelle, sah allerdings in die falsche Richtung. Man drehte es gewissermaßen um.[^fort]
 
 Drüben lag Volgelsheim. Faulmann musste den Namen ein zweites Mal lesen. Bis eben war er der festen Überzeugung gewesen, die Ortschaft heiße Vogelsheim. Woher sich das erste l auf einmal so weit nach vorn gedrängelt hatte, ließ sich später dank der recht ausführlichen Beschäftigung der Gemeinde mit ihrer eigenen Vergangenheit ein Stück weit klären. Der Ort hatte es schon 739. Damals hieß er noch Folcoaldesheim.[^volgelsheim]
 
-Auf der Karte fand sich am Rande des Gewerbegebiets ein Bauwerk mit der etwas knappen deutschen Bezeichnung "Infanterie Raum". Daneben ein Einkaufszentrum und diese verbindend die "Rue du Pourquoi-Pas". Wieso mdie ausgerechnet so bennnat war, fragte sich Faulmann. Naheliegenderweise beantwortete sie diese Frage selbst.
+Auf der Karte fand sich am Rande des Gewerbegebiets ein Bauwerk mit der etwas knappen deutschen Bezeichnung "Infanterie Raum". Daneben ein Einkaufszentrum und dazwischen die "Rue du Pourquoi-Pas". Wieso die ausgerechnet so hieß, fragte sich Faulmann. Naheliegenderweise beantwortete sie diese Frage selbst.
 
 Pourquoi pas ?[^charcot]
 
@@ -36,11 +38,11 @@ In ebenjener Straße befand sich auch "Le Palais des Pandas". Faulmann hätte si
 
 In französischen Supermärkten ist Faulmann gern. Er nimmt sich dort für Abteilungen Zeit, durch die er zu Hause, sofern er sie überhaupt aufsucht, mit einer gewissen Zielstrebigkeit hindurchgeht. Man kann das sehr schön am Joghurt beobachten. Zu Hause kauft Faulmann gelegentlich Joghurt. In Frankreich geht er erst einmal nachsehen, was sich auf dem Gebiet des Joghurts inzwischen so getan hat.
 
-Laboria und er hatten sich über das Weihnachtsessen prinzipiell ja schon verständigt. Was Faulmann hier vorfand, bzw. was man kurz danach im Einkaufswaagen fand hätte für eine recht abwechslungsreiche Gestaltung der Zeit bis weit ins neue Jahr hinein gereicht. Er ging trotzdem noch einen Gang zurück. Da war vorhin noch etwas gewesen...
+Laboria und er hatten sich über das Weihnachtsessen prinzipiell ja schon verständigt. Was Faulmann hier vorfand (beziehungsweise was man kurz darauf in seinem Einkaufswagen vorfand), hätte für eine recht abwechslungsreiche Gestaltung der Zeit bis weit ins neue Jahr hinein gereicht. Er ging trotzdem noch einen Gang zurück. Da war vorhin noch etwas gewesen ...
 
 Bier gab es hier übrigens unter anderem in Flaschen zu sieben Zehnteln eines Liters. Faulmann drehte eine davon um und las hinten noch einmal genauer nach.
 
-## Neuf-Brisach Gare. Ein Erinnerung an einen alten besuch 
+## Neuf-Brisach Gare. Eine Erinnerung an einen früheren Besuch
 
 Der Bahnhof von Volgelsheim hat einen Turm mit einer Uhr. Er ist aus rotem Sandstein und steht seit 1880 an der Strecke, auf der man einmal von Freiburg nach Colmar fahren konnte. Er war für Neuf-Brisach zuständig und hieß auch lange so. Für Jean Renoir stellte er 1937 in "La Grande Illusion" den Bahnhof von Burghoffen dar.[^gare]
 
@@ -52,7 +54,7 @@ Auf der Seite der Museumsbahn sah er sich die Bilder der Lokomotiven an. Eines d
 
 Er hätte gern gewusst, was da für eine Maschine vor dem Zug lief.
 
-Wen er da einst fragen hätte können, wusste er noch.
+Wen er da einst hätte fragen können, wusste er noch.
 
 Er schob die Finger wieder zusammen. Der Zug stand wieder in der Landschaft.
 
@@ -68,7 +70,7 @@ Laboria hatte die Karten besorgt. Bei der Gelegenheit hatten sie sich eine Weile
 
 Draußen, dicht über dem Wasser, hing ein wenig Dampf. Von seiner Schwester sah Faulmann gelegentlich nur den Kopf und die beiden nassen Ohren.
 
-Sie hatten in diesem Jahr angefangen, sich eingehender mit der Geschichte des Hauses und der damit verbundnen vorbeseitzer zu beschäftigen. Das Haus selber war ihnen dabei insofern behilflich, als man, wenn man sich über die Lage eines Zimmers uneins war, aufstehen und nachsehen konnte.
+Sie hatten in diesem Jahr angefangen, sich eingehender mit der Geschichte des Hauses und seiner Vorbesitzer zu beschäftigen. Das Haus selber war ihnen dabei insofern behilflich, als man, wenn man sich über die Lage eines Zimmers uneins war, aufstehen und nachsehen konnte.
 
 Bei den Bewohnern war das schwieriger.
 
@@ -80,15 +82,17 @@ Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen gesch
 
 ## Zeit für Brot
 
-Am Vormittag des Heiligen Abends war Faulmann in der Stadt. Er trank auf dem Münstermarkt einen Kaffee, aß eine (zwei...) Merguez und ging noch ein wenig um das Münster herum. An der Stelle, an der er eben noch gestanden hatte, standen inzwischen andere und aßen.
+Am Vormittag des Heiligen Abends war Faulmann in der Stadt. Er trank auf dem Münstermarkt einen Kaffee, aß eine (zwei ...) Merguez und ging noch ein wenig um das Münster herum. An der Stelle, an der er eben noch gestanden hatte, standen inzwischen andere und aßen.
 
 Er mochte den Markt auch wegen dieser eigentümlichen Tischgesellschaft. Man steht mit seinem halben Brötchen neben jemandem, den man nie im Leben gesehen hat, rückt ein wenig zur Seite, damit der andere an den Senf kommt, und schaut dann eine Weile gemeinsam den Leuten zu.
 
 Später saß er bei "Zeit für Brot" und trank noch einen Kaffee. Der erste war ein Marktkaffee gewesen und zählte daher nicht.
 
-"Zeit für Brot"  war eine dieser Manufakturen wie man sie seit ein paar Jahren erscheinen. HAndwerkliches Brot. Von seinem Platz aus konnte er daher der Bäckerin bei der Arbeit zusehen. Im Sommer war er in [Kommern](../_posts/2026-08-08-kommern-teil-2.md) die Stufen in eine alte Backstube hinuntergegangen. Unten hatte die Hitze in den Wänden gesessen. Auf langen Brettern lagen die runden, hellen Brote und gingen (Umher) . Eines hatte er da bereits fertig gebacken im Rucksack. Er erinnerte sich noch, dass er damals, vom Radfahren und von der Hitze draußen ohnehin schon reichlich warm, erstaunlich lange in dieser Backstube geblieben war.
+"Zeit für Brot" war eine dieser Brotmanufakturen, wie man sie seit einigen Jahren in den Innenstädten findet. Von seinem Platz aus konnte Faulmann der Bäckerin bei der Arbeit zusehen.
 
-Jetzt saß er im Dezember in Freiburg und sah wieder einem Teig beim geworden zu werden zu (ich weis das ist gramatikalsich fragwürdig aber irgendiwe mag ich es).
+Im Sommer war er in [Kommern](../_posts/2026-08-08-kommern-teil-2.md) die Stufen in eine alte Backstube hinuntergegangen. Unten hatte die Hitze in den Wänden gesessen. Auf langen Brettern lagen die runden, hellen Brote und gingen (umher?). Eines hatte er da bereits fertig gebacken im Rucksack. Er erinnerte sich noch, dass er damals, vom Radfahren und von der Hitze draußen ohnehin schon reichlich warm, erstaunlich lange in dieser Backstube geblieben war.
+
+Jetzt saß er im Dezember in Freiburg und sah wieder einem Teig beim *geworden zu werden* zu.
 
 Faulmann überlegte, ob man eigentlich für ein paar Wochen eines der leer stehenden Ladenlokale in der Innenstadt mieten könnte. Zwei Schreibtische ans Fenster, die Bildschirme ein wenig schräg, damit man von draußen mitlesen konnte. Hinten eine Kaffeemaschine. Die Aufschrift auf der Scheibe stellte er sich in einer dieser schönen, leicht unregelmäßigen Schriften vor, für die man heute eine Lizenz erwerben kann.
 
@@ -103,11 +107,13 @@ Vermutlich würde jemand hereinkommen und fragen, ob das hier noch alles von Han
 
 Er hatte in seinem Leben verhältnismäßig wenig Software angetroffen, bei der man es dem Verfasser als besonderes Verdienst angerechnet hätte, wenn er alles, was andere vor ihm schon einmal recht ordentlich programmiert hatten, noch einmal selber geschrieben hätte. Ganze Bibliotheken hatte man zu dem ausdrücklichen Zweck angelegt, sich das zu ersparen. Auch das Übersetzen der mehr oder weniger gelungenen Überlegungen des Programmierers in etwas, womit die Maschine unmittelbar etwas anfangen konnte, hatte man schon vor geraumer Zeit der Maschine überlassen.
 
-Nun konnte man ihr auf Deutsch erklären, was man gern hätte, ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens das gelgentlich auch Bäckerlich unbegabten Personen erlaubte nolenz volent einer BAckm ichung gleich  die maschione zum gehen zu bringen...
+Nun konnte man ihr auf Deutsch erklären, was man gern hätte, ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
+
+Faulmann musste an die Backmischung denken. Sie versetzte auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
 
 Faulmann sah zur Knetmaschine hinüber.
 
-Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, den Bäcker nur ein einziges Mal mit der Hand in den Teig greifen sehen. Er hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
+Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
 
 Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, die doch da oben schon stand, hier unten noch einmal eintrug.
 
@@ -223,7 +229,7 @@ Faulmann ließ die Geschichte bis zum Ende laufen.
 
 Als er die Kopfhörer wieder aus den Ohren nahm, war es im Laden auf einmal ausgesprochen lebhaft. Eine Tasse klapperte auf einer Untertasse, jemand zog einen Stuhl über den Boden. Hinter der Scheibe lagen in ordentlichen Reihen die hellen Teiglinge.
 
-Er hatte den Augenblick verpasst, in dem der Bäcker die Knetmaschine ausgeschaltet hatte.
+Er hatte den Augenblick verpasst, in dem die Bäckerin die Knetmaschine ausgeschaltet hatte.
 
 Am Abend saßen Laboria und er wieder in dem alten Haus in Freiburg. Sie hatten in den letzten Wochen einiges von dem, was sie in den Schubladen, in Briefen, auf den Rückseiten von Bildern und gelegentlich auch in Straßburg gefunden hatten, zusammengetragen. "In Gedanken neben dir" hieß die Geschichte inzwischen. An diesem Abend hörten sie sie zum ersten Mal gemeinsam.
 
@@ -253,4 +259,4 @@ Laboria fing ein Stück weiter vorn an.
 
 [^volgelsheim]: Die [Gemeinde Volgelsheim](https://www.volgelsheim.fr/Votre-commune/Presentation/Histoire-patrimoine.html) führt den Ortsnamen auf einen merowingischen Herrn namens Folcoald zurück. Mit Vögeln hat der Ortsname demnach nichts zu tun.
 
-<!-- Redaktion, vierte Fassung. Quellen zur Charcot-Fußnote in der Materialsammlung. Vor Veröffentlichung abgleichen: Beobachtungen am Imbiss, Kindheitseinkäufe, Joghurt und Biergröße, Lokbild, Thermalbad, Markt und Bäcker, Nummernbeispiel, Fotos, Kopfhörer und Schlussdialog. Straßburger Episode und Menü bleiben offen. -->
+<!-- Redaktion, fünfte Fassung. Quellen zur Charcot-Fußnote in der Materialsammlung. Vor Veröffentlichung abgleichen: Beobachtungen am Imbiss, Kindheitseinkäufe, Joghurt und Biergröße, Lokbild, Thermalbad, Markt und Bäckerin, Nummernbeispiel, Fotos, Kopfhörer und Schlussdialog. Straßburger Episode und Menü bleiben offen. -->
