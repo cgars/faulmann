@@ -101,9 +101,9 @@ Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen gesch
 
 ## Unter der Kellertreppe
 
-Im hintersten Eck unter der Kellertreppe fand Faulmann eine Flasche Chianti.
+Im hintersten Eck unter der Kellertreppe fand Faulmann mehrere Flaschen Wein.
 
-Das Etikett hatte sich inzwischen zur Hälfte von der Flasche verabschiedet. Auf der Holzkiste konnte man noch gut lesen, was auf der Flasche gestanden hatte. Castello d'Albola. Chianti Classico.
+Eine davon hatte eine eigene Holzkiste. Das Etikett hatte sich inzwischen zur Hälfte von der Flasche verabschiedet. Auf der Holzkiste konnte man noch gut lesen, was auf der Flasche gestanden hatte. Castello d'Albola. Chianti Classico.
 
 Ein kleines ovales Zettelchen weiter oben an der Flasche hatte sich erheblich besser gehalten.
 
@@ -113,9 +113,7 @@ Ein kleines ovales Zettelchen weiter oben an der Flasche hatte sich erheblich be
   <img src="{{ '/assets/img/posts/2026-weihnachten-in-freiburg/unter-der-kellertreppe.webp' | relative_url }}" alt="Eine staubige Flasche Chianti Classico von 1987 neben der offenen Holzkiste des Castello d'Albola unter der Kellertreppe." loading="lazy" decoding="async">
 </figure>
 
-In dem Jahr war Faulmann fünf geworden.
-
-Er versuchte auszurechnen, wie oft er seither über diese Flasche hinweggelaufen war. Dazu hätte er allerdings wissen müssen, wann sie jemand unter die Treppe gestellt hatte.
+Faulmann versuchte auszurechnen, wie oft er auf dem Weg in den Keller über diese Flasche hinweggelaufen war. Dazu hätte er allerdings wissen müssen, wann sie jemand unter die Treppe gestellt hatte.
 
 Auf der Flasche stand, wann in der Toskana die Trauben reif gewesen waren. Wann der Wein nach Freiburg gekommen war, hatte seinerzeit offenbar niemand für aufschreibenswert gehalten.
 
