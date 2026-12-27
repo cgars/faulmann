@@ -101,7 +101,7 @@ Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen gesch
 
 ## Unter der Kellertreppe
 
-Im hintersten Eck unter der Kellertreppe fand Faulmann mehrere Flaschen Wein.
+Im hintersten Eck unter der Kellertreppe fanden Laboria und Faulmann mehrere Flaschen Wein.
 
 Eine davon hatte eine eigene Holzkiste. Das Etikett hatte sich inzwischen zur Hälfte von der Flasche verabschiedet. Auf der Holzkiste konnte man noch gut lesen, was auf der Flasche gestanden hatte. Castello d'Albola. Chianti Classico.
 
