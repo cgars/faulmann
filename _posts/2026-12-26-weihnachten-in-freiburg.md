@@ -32,6 +32,13 @@ Er mochte diese kleinen Küchen, bei denen man schon während des Wartens einen 
 
 Faulmann aß einmal alle Vorspeisen und ein Drittel Dosa.
 
+Vor einem roten Samtvorhang stand auf einem kleinen Nachtschränkchen ein rosa blühendes Bäumchen. Faulmann, der eben erst mit erheblichem Aufwand einen Baum erworben hatte, an dem er den Schmuck noch selber anbringen musste, sah es sich eine Weile an.
+
+<figure class="faulmann-photo" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0.6rem">
+  <img src="{{ '/assets/img/posts/2026-weihnachten-in-freiburg/faulmann-beim-inder.webp' | relative_url }}" alt="Faulmann mit schwarzer Wollmütze und Brille vor der Theke des indischen Imbisses." loading="lazy" decoding="async">
+  <img src="{{ '/assets/img/posts/2026-weihnachten-in-freiburg/kirschbluete.webp' | relative_url }}" alt="Ein rosa blühendes Bäumchen auf einer kleinen Holzkommode vor dem roten Samtvorhang." loading="lazy" decoding="async">
+</figure>
+
 Für den Einkauf des Weihnachtsessens reiste man ins Elsass. Faulmann fuhr mit der Elektrokutsche nach Westen. Einige der Strecken kannte er noch von früheren Radtouren. Das hatte eine eigentümliche Verschiebung der Entfernungsverhältnisse zur Folge. Ortschaften, zwischen denen seiner Erinnerung nach durchaus nennenswerte Teile eines ausführlichen Gedankens gelegen hatten, befanden sich plötzlich in unmittelbarer Nachbarschaft.
 
 Bei Breisach ging es über den Rhein. Zum Einkaufen! Wie bemerkenswert es doch war, dass er daran so wenig bemerkenswert fand.
@@ -91,6 +98,26 @@ Faulmann hatte sich in den vergangenen Wochen eine beträchtliche Fertigkeit im 
 Laboria wusste zu manchem Namen eine Geschichte. Bei anderen kannte sie die Geschichte und hätte ganz gern den Namen gewusst.
 
 Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen geschlossen. Faulmann paddelte mit einer Hinterpfote ein wenig nach, bis er wieder neben ihr war.
+
+## Unter der Kellertreppe
+
+Im hintersten Eck unter der Kellertreppe fand Faulmann eine Flasche Chianti.
+
+Das Etikett hatte sich inzwischen zur Hälfte von der Flasche verabschiedet. Auf der Holzkiste konnte man noch gut lesen, was auf der Flasche gestanden hatte. Castello d'Albola. Chianti Classico.
+
+Ein kleines ovales Zettelchen weiter oben an der Flasche hatte sich erheblich besser gehalten.
+
+1987.
+
+<figure class="faulmann-photo">
+  <img src="{{ '/assets/img/posts/2026-weihnachten-in-freiburg/unter-der-kellertreppe.webp' | relative_url }}" alt="Eine staubige Flasche Chianti Classico von 1987 neben der offenen Holzkiste des Castello d'Albola unter der Kellertreppe." loading="lazy" decoding="async">
+</figure>
+
+In dem Jahr war Faulmann fünf geworden.
+
+Er versuchte auszurechnen, wie oft er seither über diese Flasche hinweggelaufen war. Dazu hätte er allerdings wissen müssen, wann sie jemand unter die Treppe gestellt hatte.
+
+Auf der Flasche stand, wann in der Toskana die Trauben reif gewesen waren. Wann der Wein nach Freiburg gekommen war, hatte seinerzeit offenbar niemand für aufschreibenswert gehalten.
 
 ## Zeit für Brot
 
