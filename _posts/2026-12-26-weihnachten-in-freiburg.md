@@ -132,19 +132,11 @@ Faulmann überlegte, ob man eigentlich für ein paar Wochen eines der leer stehe
 
 Als Pop-up-Galerie für zeitgenössische Kunst müsste sich das eigentlich machen lassen.
 
-Wer am Fenster stehen bliebe, könnte einem Programmierer beim Lesen von sieben Zeilen Kauderwelsch zusehen. Nach einiger Zeit würde der Programmierer mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme mit seiner Tasse herüber, stützte sich mit der freien Hand auf die Tischplatte und läse die sieben Zeilen ebenfalls.
+Wer am Fenster stehen bliebe, könnte einem Programmierer beim Lesen von einigen Zeilen Kauderwelsch zusehen. Nach einiger Zeit würde der Programmierer mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme mit seiner Tasse herüber, stützte sich mit der freien Hand auf die Tischplatte und läse die Zeilen ebenfalls. Irgendwann fragte er, weshalb der andere denn an dieser Stelle die Nummer, diese Variable... die doch da oben schon einmal standen, hier unten noch einmal eintrug.
 
-Jetzt müsste man allerdings das Fenster öffnen. Faulmann hörte bei dieser Gelegenheit ausgesprochen gern zu. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, diese Variable oder diese 10.000 Zeilen Code, die doch da oben schon einmal standen, hier unten noch einmal eintrug.
+"Das ist eine ganz andere" wäre die klassiche Antwort, bevor man der andere die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
 
-"Das ist eine ganz andere" war die vorgesehene Antwort, bevor man die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
-
-Vermutlich würde gelegentlich jemand hereinkommen und fragen, ob das hier noch alles von Hand programmiert werde.
-
-Faulmann, der sich in seiner Eigenschaft als Inhaber des Ladens inzwischen hinter der Kaffeemaschine aufhielt, hätte gern gewusst, seit wann eigentlich *noch*.
-
-Man hatte ganze Bibliotheken angelegt, um den Programmierern zu ersparen, von Hand noch einmal zu schreiben, was andere vor ihnen schon recht ordentlich hinbekommen hatten. Auch das Übersetzen in die Sprache der Maschine hatte man schon vor geraumer Zeit der Maschine selbst überlassen.
-
-Nun konnte man ihr auf Deutsch erklären, was man gern hätte, konnte ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
+Vermutlich würde auch gelegentlich jemand hereinkommen und fragen, ob das hier noch alles von Hand programmiert werde.
 
 Faulmann musste an Backmischungen denken. Sie versetzten auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
 
