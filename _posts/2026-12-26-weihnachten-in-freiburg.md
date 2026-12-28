@@ -83,11 +83,17 @@ Faulmann gefiel die Vorstellung, dass man, um im Markgräflerland einen Blauwal 
 
 ## Im Mooswald
 
-Am 23. Dezember lagen Laboria und Faulmann im warmen Wasser des Eugen-Keidel-Bades.Laboria hatte die Karten besorgt. Bei der Gelegenheit hatten sie sich eine Weile darüber unterhalten, ob der 23. Dezember, ab dem man im Thermalbad den Weihnachtstarif zu entrichten hatte, in diesem Jahr womöglich erst am 24. anfing. Sie hatte ganz gewöhnliche Eintrittskarten bekommen.Draußen, dicht über dem Wasser, hing ein wenig Dampf. Von seiner Schwester sah Faulmann gelegentlich nur den Kopf und die beiden nassen Ohren ...
+Am 23. Dezember lagen Laboria und Faulmann im warmen Wasser des Eugen-Keidel-Bades. Laboria hatte die Karten besorgt. Bei der Gelegenheit hatten sie sich eine Weile darüber unterhalten, ob der 23. Dezember, ab dem man im Thermalbad den Weihnachtstarif zu entrichten hatte, in diesem Jahr womöglich erst am 24. anfing. Sie hatte ganz gewöhnliche Eintrittskarten bekommen.
+
+Draußen, dicht über dem Wasser, hing ein wenig Dampf. Von seiner Schwester sah Faulmann gelegentlich nur den Kopf und die beiden nassen Ohren ...
 
 ---
 
-Sie hatten in diesem Jahr angefangen, sich eingehender mit der Geschichte des Hauses im Stübeweg und seiner Vorbesitzer zu beschäftigen. Das Haus selber war ihnen dabei insofern behilflich, als man, wenn man sich über die Lage eines Zimmers uneins war, aufstehen und nachsehen konnte. Bei den Bewohnern war das schwieriger. Faulmann hatte sich in den vergangenen Wochen eine beträchtliche Fertigkeit im Lesen alter Freiburger Einwohnerbücher angeeignet. Man konnte darin eine Straße entlanggehen, von Hausnummer zu Hausnummer, auf der einen Seite hinauf, auf der anderen wieder herunter. Gelegentlich bog man irgendwo ab, weil man glaubte, jemanden erkannt zu haben. Eine Stunde später war man in Straßburg und hatte vergessen, bei wem man in Freiburg eigentlich hatte nachsehen wollen. Laboria wusste zu manchem Namen eine Geschichte. Bei anderen kannte sie die Geschichte und hätte ganz gern den Namen gewusst.
+Sie hatten in diesem Jahr angefangen, sich eingehender mit der Geschichte des Hauses im Stübeweg und seiner Vorbesitzer zu beschäftigen. Das Haus selber war ihnen dabei insofern behilflich, als man, wenn man sich über die Lage eines Zimmers uneins war, aufstehen und nachsehen konnte. Bei den Bewohnern war das schwieriger.
+
+Faulmann hatte sich in den vergangenen Wochen eine beträchtliche Fertigkeit im Lesen alter Freiburger Einwohnerbücher angeeignet. Man konnte darin eine Straße entlanggehen, von Hausnummer zu Hausnummer, auf der einen Seite hinauf, auf der anderen wieder herunter. Gelegentlich bog man irgendwo ab, weil man glaubte, jemanden erkannt zu haben. Eine Stunde später war man in Straßburg und hatte vergessen, bei wem man in Freiburg eigentlich hatte nachsehen wollen.
+
+Laboria wusste zu manchem Namen eine Geschichte. Bei anderen kannte sie die Geschichte und hätte ganz gern den Namen gewusst.
 
 
 Im hintersten Eck unter der Kellertreppe fanden Laboria und Faulmann mehrere Flaschen Wein. Eine davon hatte eine eigene Holzkiste. Das Etikett hatte sich inzwischen zur Hälfte von der Flasche verabschiedet. Auf der Holzkiste konnte man noch gut lesen, was auf der Flasche gestanden hatte. Castello d'Albola. Chianti Classico. Ein kleines ovales Zettelchen weiter oben an der Flasche hatte sich erheblich besser gehalten.
@@ -102,7 +108,7 @@ Faulmann versuchte auszurechnen, wie oft er auf dem Weg in den Keller über dies
 
 ---
 
-Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen geschlossen. Faulmann paddelte mit einer Hinterpfote ein wenig nach, bis er wieder neben ihr war. Er dachte es sei Zeit für das 40° becken.
+Das Wasser bewegte die beiden langsam auseinander. Laboria hatte die Augen geschlossen. Faulmann paddelte mit einer Hinterpfote ein wenig nach, bis er wieder neben ihr war. Er dachte, es sei Zeit für das 40-Grad-Becken.
 
 
 ## Zeit für Brot
@@ -111,9 +117,9 @@ Am Vormittag des Heiligen Abends war Faulmann in der Stadt. Er trank auf dem Mü
 
 Er mochte den Markt auch wegen dieser eigentümlichen Tischgesellschaft. Man steht mit seinem halben Brötchen neben jemandem, den man noch nie im Leben gesehen hat, rückt ein wenig zur Seite, damit der andere an den Senf kommt, und schaut dann eine Weile gemeinsam den Leuten zu.
 
-Später saß er bei "Zeit für Brot" und trank noch einen Kaffee. Pardon einen Kaffee Der erste war ein Marktkaffee gewesen und zählte daher nicht.
+Später saß er bei "Zeit für Brot" und trank noch einen Kaffee. Pardon. *Einen* Kaffee. Der erste war ein Marktkaffee gewesen und zählte daher nicht.
 
-"Zeit für Brot" war eine dieser Brotmanufakturen, wie man sie seit einigen Jahren in den Innenstädten findet. Von seinem Platz aus konnte Faulmann der Bäckerin bei der Arbeit zusehen. Wenn man ehrlich war rücke man oihr sogar zimelich auf den sprichwörtlichen Pelz.
+"Zeit für Brot" war eine dieser Brotmanufakturen, wie man sie seit einigen Jahren in den Innenstädten findet. Von seinem Platz aus konnte Faulmann der Bäckerin bei der Arbeit zusehen. Wenn man ehrlich war, rückte man ihr sogar ziemlich auf den sprichwörtlichen Pelz.
 
 Im Sommer war er in [Kommern]({% post_url 2026-08-08-kommern-teil-2 %}) die Stufen in eine alte Backstube hinuntergegangen. Unten hatte die Ofenhitze in den Wänden gesessen. Auf langen Brettern lagen die runden, hellen Brote und gingen. In seinem Rucksack lag schon ein fertig gebackener Laib. Er erinnerte sich noch, dass er damals, vom Radfahren und von der Hitze draußen ohnehin schon reichlich warm, erstaunlich lange in dieser Backstube geblieben war.
 
@@ -126,25 +132,29 @@ Faulmann überlegte, ob man eigentlich für ein paar Wochen eines der leer stehe
 
 Als Pop-up-Galerie für zeitgenössische Kunst müsste sich das eigentlich machen lassen.
 
-Wer am Fenster stehen bliebe, könnte einem Entwickler beim Lesen von Zeilen kauderwelsch zusehen. Nach einiger Zeit würde er mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme herüber, stützte sich mit einer Hand auf die Tischplatte und läse die Zeilen ebenfalls.
+Wer am Fenster stehen bliebe, könnte einem Programmierer beim Lesen von sieben Zeilen Kauderwelsch zusehen. Nach einiger Zeit würde der Programmierer mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme mit seiner Tasse herüber, stützte sich mit der freien Hand auf die Tischplatte und läse die sieben Zeilen ebenfalls.
 
-Vermutlich würde manchmal jemand hereinkommen und fragen, ob das hier noch alles von Hand programmiert werde. Faulmann, der sich in seiner Eigenschaft als fiktionaler Inhaber des Ladens inzwischen gefühlt hinter der Kaffeemaschine aufhielt, hätte gern gewusst, seit wann eigentlich *noch*.
-
-Man hatte ganze Bibliotheken angelegt, um den Programmierern zu ersparen, von Hand noch einmal zu schreiben, was andere vor ihnen schon recht ordentlich hinbekommen hatten. Auch das Übersetzen in die Sprache der Maschine hatte man schon vor geraumer Zeit der Maschine selbst überlassen.
-
-Nun konnte man ihr auf Deutsch erklären, was man gern hätte, konnte ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
-
-Faulmann musste an Backmischungen denken. Sie versetzten auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
-
-Faulmann sah zur Knetmaschine hinüber.
-
-Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
-
-Beim Programmieren gab es einen Augenblick, den Faulmann ausgesprochen gern mochte. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, diese Variable oder diese 10.000 Zeilen Code, die doch da oben schon einmal standen, hier unten noch einmal eintrug.
+Jetzt müsste man allerdings das Fenster öffnen. Faulmann hörte bei dieser Gelegenheit ausgesprochen gern zu. Man hatte jemandem längere Zeit dabei zugesehen, wie er seine Arbeit machte. Irgendwann fragte man, weshalb er denn an dieser Stelle die Nummer, diese Variable oder diese 10.000 Zeilen Code, die doch da oben schon einmal standen, hier unten noch einmal eintrug.
 
 "Das ist eine ganz andere" war die vorgesehene Antwort, bevor man die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
 
-Für den zweiten Monat würde Faulmann das Ladenlokal dann gern einer Übersetzerin überlassen. Man könnte den Satz, an dem sie gerade arbeitete, außen über der Scheibe sehen. Auf dem Hinweg zum Markt läse man ihn. Auf dem Rückweg könnte man nachsehen, was aus ihm geworden war.
+Vermutlich würde gelegentlich jemand hereinkommen und fragen, ob das hier noch alles von Hand programmiert werde.
+
+Faulmann, der sich in seiner Eigenschaft als Inhaber des Ladens inzwischen hinter der Kaffeemaschine aufhielt, hätte gern gewusst, seit wann eigentlich *noch*.
+
+Man hatte ganze Bibliotheken angelegt, um den Programmierern zu ersparen, von Hand noch einmal zu schreiben, was andere vor ihnen schon recht ordentlich hinbekommen hatten. Auch das Übersetzen in die Sprache der Maschine hatte man schon vor geraumer Zeit der Maschine selbst überlassen.
+
+Nun konnte man ihr auf Deutsch erklären, was man gern hätte, konnte ihr bei der Arbeit zusehen und sich beim Ausprobieren darüber wundern, was man ihr auf Deutsch erklärt hatte. *Vibe Coding* hieß eine besonders zuversichtliche Variante dieses Verfahrens.
+
+Faulmann musste an Backmischungen denken. Sie versetzten auch den bäckerisch eher unbegabten Teil der Bevölkerung (zu dem er sich, je nach Gebäck, durchaus zählte) in die angenehme Lage, auf die Frage, ob man den Kuchen selber gebacken habe, vollkommen wahrheitsgemäß mit Ja zu antworten. Was Faulmann interessierte, war die kurze Zeitspanne zwischen diesem völlig zutreffenden Ja und dem Augenblick, in dem man sich, meist noch während der andere kaute, bemüßigt fühlte, die Backmischung zu erwähnen.
+
+Faulmann sah von der Kaffeemaschine, die es noch nicht gab, zur Knetmaschine hinüber.
+
+Die Frage, ob das Brot von Hand gemacht sei, hätte er vermutlich ohne längeres Nachdenken bejaht. Dabei hatte er, seit er hier saß, die Bäckerin nur ein einziges Mal mit der Hand in den Teig greifen sehen. Sie hatte ein Stück davon zwischen den Fingern auseinandergezogen, sich die dünne Stelle angesehen und die Maschine noch ein wenig weiterlaufen lassen.
+
+Faulmann beschloss, die Aufschrift auf der Scheibe für den ersten Monat so zu lassen.
+
+Für den zweiten Monat würde er das Ladenlokal dann gern einer Übersetzerin überlassen. Man könnte den Satz, an dem sie gerade arbeitete, außen über der Scheibe sehen. Auf dem Hinweg zum Markt läse man ihn. Auf dem Rückweg könnte man nachsehen, was aus ihm geworden war.
 
 Und wenn man selber dort säße?
 
@@ -248,7 +258,7 @@ Als er die Kopfhörer wieder aus den Ohren nahm, war es im Brotladen auf einmal 
 
 Er hatte den Augenblick verpasst, in dem die Bäckerin die Knetmaschine ausgeschaltet hatte.
 
-Am Abend saßen Laboria und er wieder in dem alten Haus in Freiburg. Sie hatten in den letzten Monaten einiges von dem, was sie in den Schubladen, in Briefen, auf den Rückseiten von Bildern gefunden hatten und was andere in Straßburg, Kiel oder im Ermland aufgestöbert hatten, zusammengetragen. "In Gedanken neben dir" hieß die Geschichte inzwischen. An diesem Abend hörten sie sie zum ersten Mal gemeinsam.
+Am Abend saßen Laboria und er im Stübeweg und hörten sich zum ersten Mal gemeinsam ihre Familiengeschichte an. "In Gedanken neben dir" hieß sie inzwischen.
 
 An einer Stelle meinte Laboria, das sei doch anders gewesen.
 
