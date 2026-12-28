@@ -2,7 +2,7 @@
 layout: post
 title: "Weihnachten in Freiburg"
 date: 2026-12-26
-published: false
+published: true
 categories: [faulmann, freiburg, rückblick]
 tags: [weihnachten, laboria, elsass, volgelsheim, jahresrückblick]
 teaser: "Ein alter Traum, ein Drittel Dosa und ein zweiter Kaffee, bei dem Faulmann noch einmal durch das Jahr blättert."
@@ -132,9 +132,9 @@ Faulmann überlegte, ob man eigentlich für ein paar Wochen eines der leer stehe
 
 Als Pop-up-Galerie für zeitgenössische Kunst müsste sich das eigentlich machen lassen.
 
-Wer am Fenster stehen bliebe, könnte einem Programmierer beim Lesen von einigen Zeilen Kauderwelsch zusehen. Nach einiger Zeit würde der Programmierer mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme mit seiner Tasse herüber, stützte sich mit der freien Hand auf die Tischplatte und läse die Zeilen ebenfalls. Irgendwann fragte er, weshalb der andere denn an dieser Stelle die Nummer, diese Variable... die doch da oben schon einmal standen, hier unten noch einmal eintrug.
+Wer am Fenster stehen bliebe, könnte einem Programmierer beim Lesen von einigen Zeilen Kauderwelsch zusehen. Nach einiger Zeit würde der Programmierer mit dem Zeigefinger auf die dritte zeigen. Der Kollege käme mit seiner Tasse herüber, stützte sich mit der freien Hand auf die Tischplatte und läse die Zeilen ebenfalls. Irgendwann würde er fragen, weshalb der andere denn an dieser Stelle die Nummer, diese Variable ... die doch da oben schon einmal stand, hier unten noch einmal eintrage.
 
-"Das ist eine ganz andere" wäre die klassiche Antwort, bevor man der andere die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
+"Das ist eine ganz andere" wäre die klassische Antwort, bevor der andere die Zeile(n) markierte und auf "Refactor" klickte (bzw. Super-l a a drückte).
 
 Vermutlich würde auch gelegentlich jemand hereinkommen und fragen, ob das hier noch alles von Hand programmiert werde.
 
