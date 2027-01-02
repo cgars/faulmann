@@ -1,0 +1,78 @@
+---
+layout: null
+title: BearAir
+permalink: /bearair/
+lang: de
+---
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="{{ page.url | absolute_url }}"><title>BearAir | Immer mit der Ruhe.</title><link rel="icon" href="captain.webp">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:22px}body{margin:0;background:#faf6e9;color:#103e34;font:16px Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;background:none;color:inherit;border:none}header,nav,.brand,.line,footer,.cta,.time{display:flex;align-items:center}header,footer,.line{justify-content:space-between}header,footer,section{padding:0 7%}header{height:86px}.brand{font:bold 39px Georgia;letter-spacing:-2px;gap:8px}.brand img{height:62px;mix-blend-mode:multiply}nav{gap:38px;font-weight:bold;font-size:15px}nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:6px}.ticket{border:1.5px solid;border-radius:30px;padding:12px 21px;display:flex;align-items:center;gap:10px}.ticket:hover{background:#efdfbf;text-decoration:none}svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7}
+small,.labels,.time{font: bold 12px 'Courier New',monospace;text-transform:uppercase;letter-spacing:1.6px}small{display:flex;gap:12px;align-items:center}small:before{content:'';width:34px;height:3px;background:#ca5728}h1,h2,h3{font-family:Georgia,serif;margin:0;letter-spacing:-.055em}h1{font-size:clamp(44px,5.1vw,136px);line-height:.96;margin:24px 0 32px}.cta{background:#11463b;color:white;gap:26px;padding:17px 25px;border-radius:32px;font-weight:bold;width:fit-content}.cta:hover{background:#216456}.cta svg{width:24px}
+section{padding-block:52px}h2{font-size:clamp(39px,4vw,70px)}.time{gap:10px;letter-spacing:1px}.time b{font-size:16px}.row,.labels{display:grid;grid-template-columns:14% 15% 23% 19% 1fr 30px;text-align:left;width:100%;align-items:center;padding:22px 0;border-bottom:1px solid #15453540}.labels{padding:26px 0 12px;color:#577066}.row{font-size:17px}.row:hover{background:#eee9d9}.row strong{font: bold 22px Georgia}.row em{font:bold 13px Arial;color:#874216;background:#f6e2bf;border-radius:25px;padding:7px 12px;justify-self:start}.row:nth-of-type(even) em{background:#dce9d7;color:#235441}.row span:first-child{font:bold 19px monospace}.fleet,footer{background:#103e34;color:#fff8e6}.cards{display:grid;grid-template-columns:1fr 1fr;gap:4vw;margin-top:30px}.cards img{width:100%;aspect-ratio:1.85;object-fit:cover;border-radius:5px}h3{font-size:36px;margin:18px 0 7px}p{line-height:1.6;max-width:49ch}.cards small{color:#eed49b}footer{padding-block:30px;font-size:14px;border-top:1px solid #ffffff44}
+dialog{background:#fff9eb;color:inherit;border:0;border-radius:14px;width:min(450px,94%);padding:30px}dialog::backdrop{background:#082c25ac}dialog h2{margin-top:24px}dialog h3{border-top:2px dashed #b5b39a;padding-top:20px;font-size:27px}dialog button:first-of-type{font-size:26px}dialog p{margin-bottom:23px}
+@media(max-width:850px){header,footer,section{padding-inline:5%}nav{gap:18px}.row,.labels{grid-template-columns:15% 17% 27% 1fr 24px}.row span:nth-child(4),.labels span:nth-child(4){display:none}}
+@media(max-width:680px){header{height:70px}.brand{font-size:29px}.brand img{height:46px}.ticket{padding:9px 13px}nav>a:not(.ticket){display:none}nav{font-size:13px}h1{font-size:clamp(49px,13vw,73px);margin:16px 0 21px}.cta{padding:13px 19px;font-size:14px}small,.time,.labels{font-size:10px}.time{display:grid;gap:3px;text-align:right}.time svg{display:none}.row,.labels{grid-template-columns:21% 1fr auto 20px;gap:3px}.row span:nth-child(2),.labels span:nth-child(2){display:none}.row strong,.row span:first-child{font-size:16px}.row em{font-size:11px;padding:6px 8px}.cards{grid-template-columns:1fr;gap:26px}section{padding-block:32px}footer{gap:22px;font-size:12px}}
+@media print{body>*:not(dialog),dialog button{display:none!important}dialog{position:static}}
+
+#crew{padding-block:clamp(42px,5vw,95px)}
+#crew h2{margin:10px 0 34px}
+.pilots,.staff{display:grid;gap:clamp(24px,3vw,60px)}
+.pilots{grid-template-columns:1fr 1fr}
+.pilots article{display:grid;grid-template-columns:40% 1fr;gap:1.6vw;align-items:start}
+.staff{grid-template-columns:repeat(3,1fr);margin-top:38px;border-top:1px solid #15453544;padding-top:38px}
+#crew img{width:100%;height:auto;display:block;border-radius:4px}
+#crew h3{font-size:clamp(29px,2.4vw,48px);line-height:1.08;margin:18px 0 10px}
+#crew .pilots h3{margin-top:0}
+.role{font:bold 14px/1.4 Arial,sans-serif;color:#8b451c}
+#crew p{margin:12px 0 0;text-wrap:pretty}
+@media(max-width:1100px){.pilots article{display:block}#crew .pilots h3{margin-top:18px}.pilots{gap:4vw}nav{gap:17px}header{padding-inline:4%}}
+@media(max-width:900px){nav a[href^="https"]{display:none}.staff{grid-template-columns:1fr}.staff article{display:grid;grid-template-columns:32% 1fr;gap:4vw}#crew .staff h3{margin-top:0}}
+@media(max-width:680px){nav a[href="#crew"]{display:block}nav{gap:12px}.staff,.pilots{display:grid;grid-template-columns:1fr;gap:32px}.staff{margin-top:32px;border:0;padding:0}.staff article{display:block}#crew .staff h3{margin-top:18px}#crew article{max-width:440px;margin:auto}#crew h2{margin-bottom:24px}}
+@media(max-width:360px){.ticket svg{display:none}.brand{font-size:25px;gap:3px}.ticket{padding:9px}}
+
+.hero{position:relative;background:#123e36;color:#fff4d8;padding:0;isolation:isolate}
+.hero img{display:block;width:100%;height:auto}
+.hero>div{position:absolute;inset:0 0 auto;padding:3.1vw 7% 0;display:grid;grid-template-columns:max-content auto;align-items:center;gap:1vw 4vw;background:linear-gradient(#092e2c70,transparent)}
+.hero small{grid-column:1/-1;color:#ffe4ad}
+.hero small:before{background:#ff935a}
+.hero h1{font-size:5.25vw;margin:0}
+.hero .cta{background:#fff1cd;color:#103e34;padding:clamp(12px,1vw,22px) 1.65vw;gap:1.6vw;font-size:clamp(14px,1.14vw,23px)}
+.hero .cta:hover{background:#ffd287}
+@media(min-width:851px){.hero{overflow:hidden}.hero img{margin-bottom:-6vw}}
+@media(max-width:680px){
+.hero>div{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:15px;padding:28px 5% 0;background:none}
+.hero img{position:relative;z-index:-1;mask-image:linear-gradient(transparent,#000 22%);margin-top:-3vw}
+.hero{display:flex;flex-direction:column-reverse}
+.hero h1{font-size:9.1vw;text-wrap:balance}
+.hero .cta{padding:10px 18px;gap:16px}
+}
+</style>
+<header><a href="#" class="brand"><img src="captain.webp" alt="">BearAir</a><nav><a href="#abflug">Abflüge</a><a href="#flotte">Unsere Flotte</a><a href="#crew">Crew</a><a href="{{ '/' | relative_url }}">Bordlektüre</a><a class="ticket" href="#abflug" id="check"><svg viewBox="0 0 24 24"><path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4zM15 5v3m0 2v4m0 2v3"/></svg>Check-in</a></nav></header>
+<main><section class="hero"><img fetchpriority="high" src="laboria-cgn.webp" alt="Laboria vor der Kölner Skyline im Stil eines Reiseplakats der 1950er Jahre"><div><small>BearAir · Köln/Bonn</small><h1>Immer mit der Ruhe.</h1><a class="cta" href="#abflug">Zu den Abflügen <svg viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></svg></a></div></section>
+<section id="abflug"><div class="line"><h2>Abflüge</h2><div class="time"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 5v7l5 3"/></svg>Köln/Bonn <b id="clock"></b></div></div>
+<div class="labels"><span>Zeit</span><span>Flug</span><span>Reiseziel</span><span>Maschine</span><span>Status</span></div><div id="rows"></div></section>
+<section class="fleet" id="flotte"><h2>Unsere Flotte</h2><div class="cards"><article><img loading="lazy" src="laboria-gate.webp" alt="Laboria am Gate in Köln/Bonn im Microsoft Flight Simulator 2024"><h3>Laboria</h3><small>Boeing 737-800 · D-BEAR1</small><p>Laboria hat schon am Vorabend gepackt. Sie wäre auch pünktlich abgeflogen, hätte sie den Kapitän nicht noch aus der Buchhandlung holen müssen.</p></article><article><img src="vesper.jpg" alt="Die beiden Seiten der grün lackierten Citation"><h3>Vesper</h3><small>Cessna Citation X · D-BEAR2</small><p>Die kleine Maschine für das zweite Frühstück in Straßburg. Der Rückflug hängt davon ab, ob man dort auch noch zu Mittag isst.</p></article></div></section>
+<section id="crew" aria-labelledby="crew-title"><small>BearAir · Personalabteilung</small><h2 id="crew-title">Unsere Crew</h2>
+<div class="pilots"><article><img loading="lazy" width="800" height="1000" src="crew/faulmann.webp" alt="Braunbär mit Schiebermütze und vier goldenen Streifen auf den Schulterklappen"><div><h3>Captain Faulmann</h3><div class="role">Gründer und Flugkapitän</div><p>Faulmann gründete BearAir aus der Überzeugung heraus, dass man auch ohne besonderen Anlass irgendwohin fliegen können sollte. Die Frage, wohin, klärt er gern beim zweiten Frühstück.</p></div></article>
+<article><img loading="lazy" width="800" height="1000" src="crew/mummrich.webp" alt="Maulwurf mit runder Brille und grüner Pilotenmütze"><div><h3>Mummrich</h3><div class="role">Copilot und Flugplanung</div><p>Auf die Frage, ob ausgerechnet ein Maulwurf als Pilot geeignet sei, verweist Mummrich auf die erheblichen Anstrengungen, die die Luftfahrt unternommen habe, um vom Sehvermögen des Piloten unabhängig zu werden.</p></div></article></div>
+<div class="staff"><article><img loading="lazy" width="800" height="1000" src="crew/dachsbert.webp" alt="Dachs mit gelockerter Krawatte und einem Bleistift in der Brusttasche"><div><h3>Dachsbert</h3><div class="role">Bodenbetrieb und Betriebsratsvorsitz</div><p>Dachsbert bestand schon vor dem ersten Flug auf der Gründung eines Betriebsrats. Den Einwand der Geschäftsführung, man kenne sich doch alle persönlich, fand er besonders überzeugend.</p></div></article>
+<article><img loading="lazy" width="800" height="1000" src="crew/liora.webp" alt="Rotfüchsin mit Seidenhalstuch und wissendem Seitenblick"><div><h3>Liora</h3><div class="role">Geschäftsführung, Personal, Sicherheit und alle weiteren Angelegenheiten</div><p>Liora wollte sich um einige organisatorische Fragen kümmern. Im Laufe der Zeit stellte sich heraus, dass es sich dabei um nahezu sämtliche Fragen handelte. Sie verfügt über weitreichende Vollmachten, von denen der Captain bislang nur zum Teil Kenntnis hat.</p></div></article>
+<article><img loading="lazy" width="800" height="1000" src="crew/vesper.webp" alt="Braune Fledermaus mit einer goldenen Kompassrose am Revers"><div><h3>Vesper</h3><div class="role">Navigation, Presse und Recherche</div><p>Als Einzige an Bord kann Vesper auch ohne Flugzeug fliegen. Bei der Routenplanung hält sie sich mit diesem Hinweis zurück. Für Rückfragen der Presse ist sie ab Einbruch der Dämmerung im alten Viadukt zu erreichen.</p></div></article></div></section></main>
+<footer><span>© BearAir · Eine virtuelle Fluggesellschaft im MSFS 2024</span><a href="#">Nach oben ↑</a></footer>
+<dialog id="pass"><div class="line"><small>BearAir · Bordkarte</small><button aria-label="Schließen" onclick="this.closest('dialog').close()">×</button></div><div id="info"></div><button class="cta" onclick="window.print()">Bordkarte drucken</button></dialog>
+<script>
+const flights=[
+['09:45','BR 101','Straßburg','Vesper','Beim Frühstück','SXB','Bitte lassen Sie im Handgepäck Platz für ein Baguette.'],
+['11:20','BR 207','Wien','Laboria','Einsteigen','VIE','Die Besatzung empfiehlt, den Anschluss im Kaffeehaus zu verpassen.'],
+['15:10','BR 303','Basel','Vesper','Mittagsschlaf','BSL','Weiterfahrt nach Freiburg. Der Kapitän steigt am Markt aus.'],
+['18:30','BR 401','Edinburgh','Laboria','Planmäßig','EDI','Bei guter Sicht sehen Sie Schottland. Andernfalls sehen Sie schottisches Wetter.']]
+function tick(){document.querySelector('#clock').textContent=new Date().toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin',hour:'2-digit',minute:'2-digit'})}
+tick();setInterval(tick,10000)
+const pass=document.querySelector('#pass')
+for(const [time,no,city,plane,status,code,note] of flights){
+const btn=document.createElement('button');btn.className='row'
+btn.innerHTML='<span>'+time+'</span><span>'+no+'</span><strong>'+city+'</strong><span>'+plane+'</span><em>'+status+'</em><svg viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></svg>'
+btn.onclick=()=>{document.querySelector('#info').innerHTML='<h2>CGN → '+code+'</h2><p>Köln/Bonn nach '+city+' · '+plane+'</p><small>'+no+' · '+time+' Uhr · Platz 1A</small><h3>Fensterplatz garantiert.</h3><p>'+note+'</p><p>Virtuelle Bordkarte · Nur im Flugsimulator gültig</p>';pass.showModal()}
+document.querySelector('#rows').append(btn)}
+document.querySelector('#check').onclick=()=>{document.querySelector('#abflug h2').textContent='Flug wählen';document.querySelector('#rows button').focus({preventScroll:true})}
+</script></html>
