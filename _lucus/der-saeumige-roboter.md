@@ -13,7 +13,11 @@ format: short
 notices:
   - title: "Wiedervorlage"
     text: >-
-      Bereits 1982 forderte die amerikanische Maschinistengewerkschaft eine "Robot Tax", wie die Washington Post im Dezember berichtete. Die künstliche Intelligenz erfreute sich seinerzeit noch einer vergleichsweise überschaubaren natürlichen Konkurrenz. Die gesellschaftliche Frage, wie mit den Produktivitätsgewinnen der Automatisierung zu verfahren sei, ist seither offenbar weniger rasch vorangekommen als die Automatisierung selbst.
+      Am 2. Januar 2027 titelte die Tagesschau "Robotersteuer: sinnvoll oder Innovationsbremse?"
+
+      Bereits im Dezember 1982 berichtete die Washington Post über die Forderung der amerikanischen Maschinistengewerkschaft nach einer "Robot Tax". Die künstliche Intelligenz erfreute sich seinerzeit noch einer vergleichsweise überschaubaren natürlichen Konkurrenz. Die gesellschaftliche Frage, wie mit den Produktivitätsgewinnen der Automatisierung zu verfahren sei, ist seither offenbar weniger rasch vorangekommen als die Automatisierung selbst.
+
+      Ob die Robotersteuer Innovationen bremst, sei dahingestellt. Dass sie selbst eine wäre, lässt sich inzwischen ausschließen.
   - title: "Der Vollständigkeit halber"
     text: >-
       Dieselben Gewerkschafter forderten im unmittelbar vorangehenden Artikel ihres Forderungskatalogs, dass die durch technischen Fortschritt gewonnene Freizeit mit keinerlei Realeinkommensverlust einhergehen dürfe (International Association of Machinists, "Let's Rebuild America", 1983, Anhang B, Art. II und III). Man war sich des hier glossierten Widerspruchs also durchaus bewusst. Womöglich sogar früher als die Glossistin.
